@@ -1,34 +1,69 @@
-![](http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=WhiteSymmetry&theme=2077)
+# WhiteSymmetry (BeyazSimetri): Mehmet Keçeci
 
-![](http://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=WhiteSymmetry&theme=2077) ![](http://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=WhiteSymmetry&theme=2077)
+---
 
-![](http://github-profile-summary-cards.vercel.app/api/cards/stats?username=WhiteSymmetry&theme=2077) ![](http://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=WhiteSymmetry&theme=2077&utcOffset=8)
+## WhiteSymmetry <img src="https://github.com/WhiteSymmetry/WhiteSymmetry/blob/main/docs/logo.png" alt="WhiteSymmetry" align="right" height="120"/>
 
-<p align="center"> <img src="https://github-readme-stats.vercel.app/api?username=WhiteSymmetry&show_icons=true&theme=gotham" alt="WhiteSymmetry" />
+---
 
-[![Mehmet Keçeci's GitHub stats](https://github-readme-stats.vercel.app/api?username=WhiteSymmetry)](https://github.com/WhiteSymmetry/)
+![GitHub followers](https://img.shields.io/github/followers/WhiteSymmetry?label=Follow&style=social)
+![](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=WhiteSymmetry&theme=2077&name=WhiteSymmetry)
+![](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=WhiteSymmetry&theme=2077)
+![](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=WhiteSymmetry&theme=2077)
+![](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=WhiteSymmetry&theme=2077)
+![](https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=WhiteSymmetry&theme=2077&utcOffset=0)
 
-![Mehmet Keçeci's GitHub stats](https://github-readme-stats.vercel.app/api?username=WhiteSymmetry&show=reviews,discussions_started,discussions_answered,prs_merged,prs_merged_percentage)
+---
+[![Scholar](https://raw.githubusercontent.com/WhiteSymmetry/WhiteSymmetry/main/images/bibliometrics.svg)](https://scholar.google.com/citations?user=PleXSXMAAAAJ)
 
-![Mehmet Keçeci's GitHub stats](https://github-readme-stats.vercel.app/api?username=WhiteSymmetry&show_icons=true)
+[![Profile details](https://raw.githubusercontent.com/WhiteSymmetry/WhiteSymmetry/main/profile-summary-card-output/blueberry/0-profile-details.svg)](https://github.com/WhiteSymmetry)
 
-![Mehmet Keçeci's GitHub stats](https://github-readme-stats.vercel.app/api?username=WhiteSymmetry&show_icons=true&theme=radical)
+[![Repos per language](https://raw.githubusercontent.com/WhiteSymmetry/WhiteSymmetry/main/profile-summary-card-output/blueberry/1-repos-per-language.svg)](https://github.com/WhiteSymmetry)
+
+[![Most commit language](https://raw.githubusercontent.com/WhiteSymmetry/WhiteSymmetry/main/profile-summary-card-output/blueberry/2-most-commit-language.svg)](https://github.com/WhiteSymmetry)
+
+[![Stats](https://raw.githubusercontent.com/WhiteSymmetry/WhiteSymmetry/main/profile-summary-card-output/blueberry/3-stats.svg)](https://github.com/WhiteSymmetry)
+
+[![Productive time](https://raw.githubusercontent.com/WhiteSymmetry/WhiteSymmetry/main/profile-summary-card-output/blueberry/4-productive-time.svg)](https://github.com/WhiteSymmetry)
+
+---
+
+### Bu yılın katkı takvimi
+
+![Bu yılın GitHub katkı takvimi](./metrics.plugin.calendar.svg)
+
+### Tüm geçmişin katkı takvimi
+
+![Tüm geçmişin GitHub katkı takvimi](./metrics.plugin.calendar.full.svg)
 
 [![Orcid](https://img.shields.io/badge/Orcid-12100E?style=for-the-badge&logo=orcid&logoColor=white)](https://orcid.org/0000-0001-9937-9839)
 [![ResearchGate](https://img.shields.io/badge/ResearchGate-0077B5?style=for-the-badge&logo=researchgate&logoColor=white)](https://www.researchgate.net/profile/Mehmet-Kececi)
 [![Google Scholar](https://img.shields.io/badge/GoogleScholar-0077B5?style=for-the-badge&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=PleXSXMAAAAJ&hl=en)
 [![Academia](https://img.shields.io/badge/Academia-0077B5?style=for-the-badge&logo=academia&logoColor=white)](https://independent.academia.edu/mkececi)
 [![SciProfiles](https://img.shields.io/badge/SciProfiles-0077B5?style=for-the-badge&logo=academia&logoColor=white)](https://sciprofiles.com/profile/mkececi)
+[![ISNI](https://img.shields.io/badge/ISNI-0077B5?style=for-the-badge&logo=isni&logoColor=white)](https://isni.org/isni/0000000530972211)
+[![Colab](https://img.shields.io/badge/Colab-0077B5?style=for-the-badge&logo=isni&logoColor=white)](https://colab.ws/researchers/R-3FBF8-05DEC-SV71E)
+
+
+---
+
+### Languages
+
+![Languages used](./metrics.plugin.languages.svg)
+
+---
 
 
 [![Open Science Articles (OSAs)](https://img.shields.io/badge/OpenScienceArticles-0077B5?style=for-the-badge&logo=opensciencearticles&logoColor=white)](https://zenodo.org/communities/bilginomi/records)
 [![Open Work Flow Articles (OWFAs)](https://img.shields.io/badge/OpenWorkFlowArticles-0077B5?style=for-the-badge&logo=openworkflowarticles&logoColor=white)](https://workflowhub.eu/collections/34)
 [![Open Science Knowledge Articles (OSKAs)](https://img.shields.io/badge/OpenScienceKnowledgeArticles-0077B5?style=for-the-badge&logo=openscienceknowledgearticles&logoColor=white)](https://works.hcommons.org/collections/03072025/)
-[![Open Science Output Articles (OSOAs)](https://img.shields.io/badge/OpenScienceOutputArticles-0077B5?style=for-the-badge&logo=openscienceuutputarticles&logoColor=white)](https://osf.io/j9f5c)
-
-
+[![OSF](https://img.shields.io/badge/OSF-0077B5?style=for-the-badge&logo=osf&logoColor=white)](https://osf.io/j9f5c)
+[![Açık Bilim Veri Alanı (ABVA)](https://img.shields.io/badge/AçıkBilimVeriAlanı(ABVA)-0077B5?style=for-the-badge&logo=osf&logoColor=white)](https://aperta.ulakbim.gov.tr/communities/abva/records)
+[![Açık Bilim Veri Alanı (ABVA)](https://img.shields.io/badge/AçıkBilimVeriAlanı(ABVA)-0077B5?style=for-the-badge&logo=osf&logoColor=white)](https://aperta.ulakbim.gov.tr/communities/abva/records)
+[![Open Pub Articles (OPAs)](https://img.shields.io/badge/OpenPubArticles(OPAs)-0077B5?style=for-the-badge&logo=osf&logoColor=white)](https://opas.pubpub.org/)
 
 ---
+
   <a
     id="cy-effective-orcid-url"
     class="underline"
@@ -42,72 +77,80 @@
         alt="ORCID iD icon"/>
       https://orcid.org/0000-0001-9937-9839
     </a>
+    
 ---
 
-```mermaid
-  graph TD;
-    grikod[<a href="https://github.com/KuantumBS/grikod" style="text-decoration:none;">grikod</a> <br><span style="font-size:10px;">grikod</span>];
-    grikod2[<a href="https://github.com/KuantumBS/grikod2" style="text-decoration:none;">grikod2</a> <br><span style="font-size:10px;">grikod2</span>];
-    adnus[<a href="https://github.com/WhiteSymmetry/adnus" style="text-decoration:none;">adnus</a> <br><span style="font-size:10px;">adnus</span>];
-    oresme[<a href="https://github.com/WhiteSymmetry/oresme" style="text-decoration:none;">oresme</a> <br><span style="font-size:10px;">oresme</span>];
-    oresmej[<a href="https://github.com/WhiteSymmetry/oresmej" style="text-decoration:none;">oresmej</a> <br><span style="font-size:10px;">oresmej</span>];
-    oresmen[<a href="https://github.com/WhiteSymmetry/oresmen" style="text-decoration:none;">oresmen</a> <br><span style="font-size:10px;">oresmen</span>];
-    kececilayout[<a href="https://github.com/WhiteSymmetry/kececilayout" style="text-decoration:none;">kececilayout</a> <br><span style="font-size:10px;">kececilayout</span>];
-    kececifractals[<a href="https://github.com/WhiteSymmetry/kececifractals" style="text-decoration:none;">kececifractals</a> <br><span style="font-size:10px;">kececifractals</span>];
-    kececisquares[<a href="https://github.com/WhiteSymmetry/kececisquares" style="text-decoration:none;">kececisquares</a> <br><span style="font-size:10px;">kececisquares</span>];
-    kececinumbers[<a href="https://github.com/WhiteSymmetry/kececinumbers" style="text-decoration:none;">kececinumbers</a> <br><span style="font-size:10px;">kececinumbers</span>];
-```
-
-```mermaid
-mindmap
-  root((Keçeci Projeleri))
-    Temel Altyapı Projeleri
-      grikod
-        ::icon(fa fa-code)
-        Temel matematiksel algoritmalar
-      grikod2
-        ::icon(fa fa-code)
-        Geliştirilmiş matematiksel algoritmalar
-    Graf Teorisi ve Görselleştirme
-      adnus
-        ::icon(fa fa-project-diagram)
-        Graf teorisi ve görselleştirme
-      oresme
-        ::icon(fa fa-project-diagram)
-        Graf teorisi ve görselleştirme araçları
-        oresmej
-          ::icon(fa fa-code-branch)
-          Jax için oresme
-        oresmen
-          ::icon(fa fa-code-branch)
-          Numba için oresme
-    Keçeci Görselleştirme Projeleri
-      kececilayout
-        ::icon(fa fa-sitemap)
-        Graf düzenleme ve görselleştirme
-      kececifractals
-        ::icon(fa fa-infinity)
-        Fraktal görselleştirme
-      kececisquares
-        ::icon(fa fa-th)
-        Kare düzenlemeleri
-      kececinumbers
-        ::icon(fa fa-sort-numeric-down)
-        Sayısal desenler ve görselleştirme
-    Kullanılan Araçlar ve Kütüphaneler
-      ::icon(fa fa-tools)
-      Python Kütüphaneleri
-```
+![Projects](https://img.shields.io/badge/Projects-18-blue)
+![Languages](https://img.shields.io/badge/Languages-Python%2C%20R%2C%20Rust-yellow)
+![Scope](https://img.shields.io/badge/Scope-Scientific%20%26%20Mathematical-green)
 
 ---
 
-Physicist (Completed the dissertation phase of the Ph.D. in Physics), Reviewer, Author, Teacher & Lecturer, Occupational Safety Specialist
+Physicist (Completed the dissertation phase of the Ph.D. in Physics), Reviewer, Author, Teacher & Lecturer, Occupational Safety Specialist, Editor
 
-Reviewer (~30 International Scientific Journal, 2012 - ***, > 200 English, Turkish articles)
+Reviewer (~30 International Scientific Journal, 2012 - ***, > 250 English, Turkish articles)
 
 ---
 
 # International & National Papers, Scientific Symposium, Announcements, Conference Proceedings, etc.:
+
+Keçeci, M. (2026). Detecting Fractional Quantum Memory in NV Centers: Model Selection, SNR, and Protocol-Count Criteria. https://doi.org/10.5281/zenodo.23997739
+
+Keçeci, M. (2026). Paradigm Shift at the Boundary: Quantum Limits from Tunneling Barriers to Carbon Nanotubes and Computational Power. Open Science Articles (OSAs), Zenodo. https://doi.org/10.5281/zenodo.23946585
+
+Keçeci, M. (2026). Quantum Geometry, Topological Phases, and New Mathematical Structures: An Interdisciplinary Perspective. Open Science Articles (OSAs), Zenodo. https://doi.org/10.5281/zenodo.23904208
+
+Keçeci, M. (2026). Topological Interface Engineering in Weyl–Superconductor Heterostructures: Emergent Majorana Arcs, Non-Abelian Braiding, and K-Theory Classification via the Stratum Model. Open Science Articles (OSAs), Zenodo. https://doi.org/10.5281/zenodo.23885556
+
+Keçeci, M. (2026). NV Merkezlerinde Kesirli Kuantum Bellek Tespiti: Model Seçimi, SNR ve Protokol Sayısı Kriterler. Open Science Articles (OSAs), Zenodo. https://doi.org/10.5281/zenodo.23751138
+
+Keçeci, M. (2026). Kesirli Kuantum Dinamiği Altında Stratum Mimarisi: NV-Weyl-Majorana Karma Sistemlerinde Topolojik Koruma, Kuantum Hata Düzeltme ve Işınlanma. Open Science Articles (OSAs), Zenodo. https://doi.org/10.5281/zenodo.23605556
+
+Keçeci, M. (2026). Mittag-Leffler ve Prabhakar Fonksiyonlarının Python'da Güvenli ve Doğru Hesaplanması. Open Science Articles (OSAs), Zenodo. https://doi.org/10.5281/zenodo.23550353
+
+Keçeci, M. (2026). Kare Kafes t-J Modelinden Topolojik Majorana Modlarına: Güçlü Korelasyonlu Elektron Sistemlerinde Spin-Yük Ayrışmasının Kuantum Örgü Simülasyonu. Open Science Articles (OSAs), Zenodo. https://doi.org/10.5281/zenodo.23488782
+
+Keçeci, M. (2026). Gelecek Nesil Yapay Zeka Sistemleri için Bellek Mimarilerinde Paradigma Değişimi. Open Science Articles (OSAs), Zenodo. https://doi.org/10.5281/zenodo.23463618
+
+Mehmet K. 2026. From Cryptography to Quantum Visualization: Versatile Applications of the Keçeci Curve Family. preprints.ru. https://doi.org/10.24108/preprints-3116646
+
+Keçeci, M. (2026). From Quantum Beats to Topological Protection: A Stratum-Based Hybrid Architecture Integrating NV Centers, Weyl Interfaces, and Majorana Qubits for Fault-Tolerant Quantum Computing. Open Science Articles (OSAs), Zenodo. https://doi.org/10.5281/zenodo.23427142
+
+Keçeci, M. (2026). Kuantum Atımlarından Topolojik Korumaya: Hata Toleranslı Kuantum Hesaplama İçin NV Merkezleri, Weyl Arayüzleri ve Majorana Kübitlerini Bütünleştiren Stratum Tabanlı Karma Mimari. Open Science Articles (OSAs), Zenodo. https://doi.org/10.5281/zenodo.23349901
+
+Keçeci, M. (2026). Nano Yapılı Magnetooptik Granatların Entegre Kuantum Fotonikteki Rolü: İnce Film Büyütme, Fotonik Kristal Tasarımı ve Çip Ölçeğinde Kuantum Transdüksiyon. Open Science Articles (OSAs), Zenodo. https://doi.org/10.5281/zenodo.23328331
+
+Keçeci, M. (2026). Applications and Significance of Magneto-Optical Garnets in Quantum Computing and the Quantum Internet. Open Science Articles (OSAs), Zenodo. https://doi.org/10.5281/zenodo.23308278
+
+Keçeci, M. (2026). Magnetooptik Granatların Kuantum Bilgisayarlar ve Kuantum İnternet Alanındaki Kullanımı ve Önemi. Open Science Articles (OSAs), Zenodo. https://doi.org/10.5281/zenodo.23289589
+
+Keçeci, M. (2026). Sınırdaki Paradigma Değişimi: Kuantum Tünelleme Bariyerinden Karbon Nanotüplere ve Hesaplama Gücüne Uzanan Kuantum Limitleri. Open Science Articles (OSAs), Zenodo. https://doi.org/10.5281/zenodo.23267798
+
+Keçeci, M. (2026). r3cal: A Multilingual, Embeddable, and Standards-Compliant Library for Resistor Color Code Calculation. Open Science Articles (OSAs), Zenodo. https://doi.org/10.5281/zenodo.24112608
+
+Keçeci, M. (2026). r3cal: Çok Dilli, Gömülebilir ve Standartlara Uygun Bir Direnç Renk Kodu Hesaplayıcı Kütüphanesi. Open Science Articles (OSAs), Zenodo. https://doi.org/10.5281/zenodo.23251543
+
+Keçeci, M. (2026). Signal Enhancement in X-Ray Technologies: Theoretical Foundations, Technological Implications, and Future Perspectives. SSRN. http://dx.doi.org/10.2139/ssrn.7579539 
+
+Keçeci, M. (2026). kececicurve (Version V1) [Data set]. Open Dataverse Articles (ODAs), Harvard Dataverse. https://doi.org/10.7910/DVN/BWKWOY; https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/BWKWOY
+
+Keçeci, M. (2026). X-Ray Amplification: Physics, Technology, and Perspectives. Open Pub Articles (OPAs). https://doi.org/10.21428/aaf7bfa8.e4eab22d
+  
+Keçeci, M. (2026). Non-Lineer Alan Teorilerinden Topolojik Kuantum Hesaplamaya Karma Ardaşık Düzen Modellemesi ve Verimlilik Analizi. Open Science Articles (OSAs), Zenodo. https://doi.org/10.5281/zenodo.23096428
+
+Keçeci, M. (2026). Weyl–Süperiletken Heteroyapılarda Topolojik Arayüz Mühendisliği: Stratum Modeli ile Ortaya Çıkan Majorana Yayları, Non-Abelian Örgüleme ve K‑Teorisi Sınıflandırması. Open Science Articles (OSAs), Zenodo. https://doi.org/10.5281/zenodo.21908118
+
+Keçeci, M. (2026). From Feeble Signals to Intense X-rays: Physical Foundations, Technological Applications, and Future Perspectives of Amplification. Open Science Articles (OSAs), Zenodo. https://doi.org/10.5281/zenodo.21235074
+
+Keçeci, M. (2026). Zayıf Sinyallerden Güçlü X-Işınlarına: Amplifikasyonun Fiziksel Temelleri, Teknolojik Uygulamaları ve Gelecek Perspektifleri. Open Science Articles (OSAs), Zenodo. https://doi.org/10.5281/zenodo.21137301
+
+Keçeci, M. (2026). Weyl semimetals. OSF. https://doi.org/10.31219/osf.io/849xv_v9
+
+Keçeci, M. (2026). From Nanotechnology to Topological Quantum Computers: An Interdisciplinary Leap. Cambridge Open Engage. https://doi.org/10.33774/coe-2026-jlpg5
+
+Keçeci, M. (2026). Keçeci Eğrisi Âilesinin Yerellik Performansı ve Kuantum Durum Simülasyonlarındaki Uygulamaları. Open Science Articles (OSAs), Zenodo. https://doi.org/10.5281/zenodo.20263326
+
+Keçeci, M. (2026). Keçeci Curve: A Circular-Based Parametric Space-Filling Curve Family. Open Science Articles (OSAs), Zenodo. https://doi.org/10.5281/zenodo.19885259
 
 Keçeci, M. (2026). Keçeci Eğrisi: Dairesel Temelli Parametrik Bir Uzay Doldurma Eğrisi Âilesi. Open Science Articles (OSAs), Zenodo. https://doi.org/10.5281/zenodo.19796065
 
@@ -115,29 +158,31 @@ Keçeci, M. (2026). Space-Filling Curves for Quantum Computing: From Molecular S
 
 Keçeci, M. (2026). kececicurve. Open Science Articles (OSAs), Zenodo. https://doi.org/10.5281/zenodo.19696338
 
-Keçeci, M. (2026). spacecurves (0.1.3). Open Science Articles (OSAs), Zenodo. https://doi.org/10.5281/zenodo.19672791
+Keçeci, M. (2026). spacecurves. Open Science Articles (OSAs), Zenodo. https://doi.org/10.5281/zenodo.19672791
 
 Keçeci, M. (2026). Kuantum Hesaplamada Uzay Dolduran Eğriler: Moleküler Simülasyonlardan Hata Düzeltmeye. Open Science Articles (OSAs), Zenodo.	https://doi.org/10.5281/zenodo.19666944
 
 Keçeci, M. (2026). Hilbert Uzayları Üzerinden Kuantum Mekaniğini Anlamak: Kuantum Hesaplamada Uygulamalar. Open Science Articles (OSAs), Zenodo.	 https://doi.org/10.5281/zenodo.19221265
 
+Keçeci, M. (2026). Nodal-Line Yarımetalleri: Kuantum Bilişiminde Geometrik Bir Avantaj. Open Pub Articles (OPAs), PubPub. https://doi.org/10.21428/aaf7bfa8.7cda9748, https://opas.pubpub.org/pub/lqhxrioo
+
+Keçeci, M. (2026). Majorana Fermiyonlarından Kuantum Cihazlarına: Kuantum Bilgisayarlara Giden Yolda Nanoyapılar. Open Science Articles (OSAs), Zenodo. https://doi.org/10.5281/zenodo.24087678
+
 Keçeci, M. (2026). Majorana Fermiyonlarından Kuantum Cihazlarına: 2. Kuantum Çağında Nanomalzemeler. Mendeley Data, https://doi.org/10.17632/7zn25dktdh 
 
-Keçeci, M. (2026). Nodal-Line Yarımetalleri: Kuantum Bilişiminde Geometrik Bir Avantaj. Open Pub Articles (OPAs). https://doi.org/10.21428/aaf7bfa8.7cda9748, https://opas.pubpub.org/pub/lqhxrioo
-
-Keçeci, M. (2026). Majorana Fermiyonlarından Kuantum Cihazlarına: İkinci Kuantum Çağında Nanomalzemelerin Rolü. Open Pub Articles (OPAs). https://doi.org/10.21428/aaf7bfa8.215373ff, https://opas.pubpub.org/pub/odgdo83p
+Keçeci, M. (2026). Majorana Fermiyonlarından Kuantum Cihazlarına: İkinci Kuantum Çağında Nanomalzemelerin Rolü. Open Pub Articles (OPAs), PubPub. https://doi.org/10.21428/aaf7bfa8.215373ff, https://opas.pubpub.org/pub/odgdo83p
 
 Keçeci, M. (2026). Tenth-Century Scholar Imam Ismail al-Jawhari: The Second Founder of Aerodynamics. Open Science Articles (OSAs), Zenodo. https://doi.org/10.5281/zenodo.18418431
 
-Keçeci, M. (2001). The Keçeci-Fujii Model Derived from Akdeniz-Dane Model: 2n-Dimensional Instanton Solutions, Higher-Derivative Interactions and Quantum Information Applications. Open Science Articles (OSAs), Zenodo. https://doi.org/10.5281/zenodo.18399634
+Keçeci, M. (2026). The Keçeci-Fujii Model Derived from Akdeniz-Dane Model: 2n-Dimensional Instanton Solutions, Higher-Derivative Interactions and Quantum Information Applications. Open Science Articles (OSAs), Zenodo. https://doi.org/10.5281/zenodo.18399634
 
-Keçeci, M. (2001). Akdeniz-Dane Modelinden Keçeci-Fujii Modeline: 2n-Boyutlu Instanton Çözümleri, Yüksek Türevli \\ Etkileşimler ve Kuantum Bilgi Uygulamaları. Open Science Articles (OSAs), Zenodo. https://doi.org/10.5281/zenodo.18399540
+Keçeci, M. (2026). Akdeniz-Dane Modelinden Keçeci-Fujii Modeline: 2n-Boyutlu Instanton Çözümleri, Yüksek Türevli Etkileşimler ve Kuantum Bilgi Uygulamaları. Open Science Articles (OSAs), Zenodo. https://doi.org/10.5281/zenodo.18399540
 
 Keçeci, M. (2026). 2n-Boyutlu Fujii Modelinde Instanton Benzeri Çözümler ve Yüksek Türevli Instantonlar Arasındaki Kuplaj Sabitinin Rolü. Open Science Articles (OSAs), Zenodo. https://doi.org/10.5281/zenodo.18398161
 
 Keçeci, M. (2026). Onuncu Yüzyıl Âlimi İmâm İsmâil el-Cevherî: Aerodinamik Biliminin İkinci Kurucusu. Open Science Articles (OSAs), Zenodo. https://doi.org/10.5281/zenodo.18217812
 
-Keçeci, M. (2025). KHA-256: A Next-Generation Cryptographic Hash Function Based on Keçeci Numbers and Mathematical Constants. Open Science Articles (OSAs), Zenodo. https://doi.org/10.5281/zenodo.18156885
+Keçeci, M. (2026). KHA-256: A Next-Generation Cryptographic Hash Function Based on Keçeci Numbers and Mathematical Constants. Open Science Articles (OSAs), Zenodo. https://doi.org/10.5281/zenodo.18156885
 
 Keçeci, M. (2025). KHA-256. GitHub, PyPI, Anaconda, Zenodo. https://doi.org/10.5281/zenodo.18089401 & https://github.com/WhiteSymmetry/kha256 & https://pypi.org/project/kha256 & https://anaconda.org/bilgi/kha256 
 
@@ -161,9 +206,9 @@ Keçeci, M. (2025). Characterization of Keçeci Number Systems as Chaotic and Hy
 
 Keçeci, M. (2025). Deterministic Visualization of Distribution Power Grids: Integration of Power Grid Model and Keçeci Layout. Open Science Articles (OSAs), Zenodo. https://doi.org/10.5281/zenodo.16934620
 
-Keçeci, M. (2025). An Interactive Tool for Graph Theory Education: Exploring the Hamiltonian Problem with Z3 and the Keçeci Layout. Open Science Output Articles (OSOAs), OSF.	 https://doi.org/10.17605/OSF.IO/HZU8Y 
+Keçeci, M. (2025). An Interactive Tool for Graph Theory Education: Exploring the Hamiltonian Problem with Z3 and the Keçeci Layout. OSF.	 https://doi.org/10.17605/OSF.IO/HZU8Y 
 
-Keçeci, M. (2025). The Hamiltonian Problem in Graph Theory Education: An Interactive Approach Using Z3 and the Keçeci Layout. Open Science Knowledge Articles (OSKAs), . https://doi.org/10.17613/mvq42-h4262
+Keçeci, M. (2025). The Hamiltonian Problem in Graph Theory Education: An Interactive Approach Using Z3 and the Keçeci Layout. Open Science Knowledge Articles (OSKAs). https://doi.org/10.17613/mvq42-h4262
 
 Keçeci, M. (2025). Solving the Hamiltonian Problem in Graph Theory Education with Z3 and the Keçeci Layout. Open Work Flow Articles (OWFAs), WorkflowHub.	 https://doi.org/10.48546/workflowhub.document.48.2
 
@@ -171,11 +216,11 @@ Keçeci, M. (2025). Hamiltonian Problem with Z3 and the Keçeci Layout. Research
 
 Keçeci, M. (2025). A Novel Tool for Graph Theory Education: Interactive Exploration of the Hamiltonian Problem with Z3 and the Keçeci Layout. Open Science Articles (OSAs), Zenodo. https://doi.org/10.5281/zenodo.16920991
 
-Keçeci, M. (2025). Z3 ve Keçeci Layout ile Hamilton Problemi. ResearchGate.	https://doi.org/10.13140/RG.2.2.23316.97924 
+Keçeci, M. (2025). Z3 ve Keçeci Layout ile Hamilton Problemi. ResearchGate.	https://doi.org/10.13140/RG.2.2.23316.97924
 
-Keçeci, M. (2025). Graf Teorisi Eğitiminde Yeni Bir Araç: Z3 ve Keçeci Layout ile Hamilton Probleminin İnteraktif Keşfi. Open Science Output Articles (OSOAs), OSF.	https://doi.org/10.17605/OSF.IO/E23US 
+Keçeci, M. (2025). Graf Teorisi Eğitiminde Yeni Bir Araç: Z3 ve Keçeci Layout ile Hamilton Probleminin İnteraktif Keşfi. OSF.	https://doi.org/10.17605/OSF.IO/E23US 
 
-Keçeci, M. (2025). Graf Teorisi Eğitiminde Z3 ve Keçeci Layout ile Hamilton Problemi. Open Science Knowledge Articles (OSKAs), . https://doi.org/10.17613/g5r9k-ksb90
+Keçeci, M. (2025). Graf Teorisi Eğitiminde Z3 ve Keçeci Layout ile Hamilton Problemi. Open Science Knowledge Articles (OSKAs). https://doi.org/10.17613/g5r9k-ksb90
 
 Keçeci, M. (2025). Graf Teorisi Eğitiminde Z3 ve Keçeci Dizilimi ile Hamilton Problemi. Open Work Flow Articles (OWFAs), WorkflowHub. https://doi.org/10.48546/workflowhub.document.45.2
 
@@ -197,13 +242,13 @@ Keçeci, M. (2025). The Unifying Role of Hilbert Space in Quantum Field Theory a
 
 Keçeci, M. (2025). Keçeci Varsayımı'nın Hesaplanabilirliği: Sonlu Adımda Kararlı Yapıya Yakınsama Sorunu. Open Work Flow Articles (OWFAs), WorkflowHub. https://doi.org/10.48546/workflowhub.document.44.1; https://doi.org/10.48546/workflowhub.document.44.2
 
-Keçeci, M. (2025). Keçeci Varsayımı ve Dinamik Sistemler: Farklı Başlangıç Koşullarında Yakınsama ve Döngüler. Open Science Output Articles (OSOAs), OSF. https://doi.org/10.17605/OSF.IO/68AFN
+Keçeci, M. (2025). Keçeci Varsayımı ve Dinamik Sistemler: Farklı Başlangıç Koşullarında Yakınsama ve Döngüler. OSF. https://doi.org/10.17605/OSF.IO/68AFN
 
-Keçeci, M. (2025). Keçeci Varsayımı: Periyodik Çekiciler ve Keçeci Asal Sayısı (KPN) Kavramı. Open Science Knowledge Articles (OSKAs), . https://doi.org/10.17613/g60hy-egx74
+Keçeci, M. (2025). Keçeci Varsayımı: Periyodik Çekiciler ve Keçeci Asal Sayısı (KPN) Kavramı. Open Science Knowledge Articles (OSKAs). https://doi.org/10.17613/g60hy-egx74
 
-Keçeci, M. (2025). Hilbert Space: The Mathematical Engine of Quantum Information Processing. Open Science Knowledge Articles (OSKAs), . https://doi.org/10.17613/6gagh-4dw41
+Keçeci, M. (2025). Hilbert Space: The Mathematical Engine of Quantum Information Processing. Open Science Knowledge Articles (OSKAs). https://doi.org/10.17613/6gagh-4dw41
 
-Keçeci, M. (2025). Hilbert Space as the Geometric Foundation of Quantum Mechanics and Computing. Science Output Articles (OSOAs), OSF. https://doi.org/10.17605/OSF.IO/ZXDBK
+Keçeci, M. (2025). Hilbert Space as the Geometric Foundation of Quantum Mechanics and Computing. OSF. https://doi.org/10.17605/OSF.IO/ZXDBK
 
 Keçeci, M. (2025). Keçeci Varsayımı: Collatz Genelleştirmesi Olarak Çoklu Cebirsel Sistemlerde Yinelemeli Dinamikler. Open Science Articles (OSAs), Zenodo. https://doi.org/10.5281/zenodo.16702475
 
@@ -211,7 +256,7 @@ Keçeci, M. (2025). The Keçeci Layout: A Deterministic Visualisation Framework 
 
 Keçeci, M. (2025). oresmen (0.1.0). Zenodo. https://doi.org/10.5281/zenodo.16634186
 
-Keçeci, M. (2025). The Signature of a Sequence: Variability and Stability in Keçeci and Oresme Numbers. ScienceOpen Preprints. https://doi.org/10.14293/PR2199.001860.v1
+Keçeci, M. (2025). The Signature of a Sequence: Variability and Stability in Keçeci and Oresme Numbers. ScienceOpen Preprints. https://doi.org/10.14293/PR2199.001860.v2
 
 Keçeci, M. (2025). Döngülerden Vektörleştirmeye: Harmonik Seriler için Saf Python ve JAX Performans Karşılaştırması. Authorea. https://doi.org/10.22541/au.175390609.94042878/v1
 
@@ -225,9 +270,9 @@ Keçeci, M. (2025). Hipergerçek Analiz ve Nötrosofik Kümelere Dayalı Keçeci
 
 Keçeci, M. (2025). Dynamic Modelling of Keçeci Numbers Based on Hyperreal Analysis and Neutrosophic Sets. Open Science Knowledge Articles (OSKAs), Knowledge Commons. https://doi.org/10.17613/n4cqw-efp22
 
-Keçeci, M. (2025). Harmonik Seri Hesaplamalarının Modernizasyonu: Geleneksel Python ve JAX Arasında Bir Performans Kıyaslaması. Science Output Articles (OSOAs), OSF. https://doi.org/10.17605/OSF.IO/BT5A3
+Keçeci, M. (2025). Harmonik Seri Hesaplamalarının Modernizasyonu: Geleneksel Python ve JAX Arasında Bir Performans Kıyaslaması. OSF. https://doi.org/10.17605/OSF.IO/BT5A3
 
-Keçeci, M. (2025). Modernising the Computation of Harmonic Series: A Performance Benchmark between JAX and Traditional Python. Science Output Articles (OSOAs), OSF. https://doi.org/10.17605/OSF.IO/56JDU
+Keçeci, M. (2025). Modernising the Computation of Harmonic Series: A Performance Benchmark between JAX and Traditional Python. OSF. https://doi.org/10.17605/OSF.IO/56JDU
 
 Keçeci, M. (2025). Hesaplamalı Matematikte Verimlilik ve Sürdürülebilirlik: Harmonik Seri İçin JAX Tabanlı Bir Yaklaşım. Open Science Knowledge Articles (OSKAs), Knowledge Commons. https://doi.org/10.17613/bfw58-cbm15 
 
@@ -247,15 +292,15 @@ Keçeci, M. (2025). Keçeci Sayılarının Nötrosofik ve Hipergerçek Uzaylarda
 
 Keçeci, M. (2025). Geometric Interpretations of Keçeci Numbers within Neutrosophic and Hyperreal Number Systems. Open Work Flow Articles (OWFAs), WorkflowHub. https://doi.org/10.48546/workflowhub.document.41.1
 
-Keçeci, M. (2025). Keçeci Sayılarının Nötrosofik Küme Teorisi ve Hipergerçek Uzaylarda İncelenmesi. Science Output Articles (OSOAs), OSF. https://doi.org/10.17605/OSF.IO/KVCB6
+Keçeci, M. (2025). Keçeci Sayılarının Nötrosofik Küme Teorisi ve Hipergerçek Uzaylarda İncelenmesi. OSF. https://doi.org/10.17605/OSF.IO/KVCB6
 
-Keçeci, M. (2025). Investigation of Keçeci Numbers via Neutrosophic Set Theory and Hyperreal Spaces. Science Output Articles (OSOAs), OSF. https://doi.org/10.17605/OSF.IO/VMK82
+Keçeci, M. (2025). Investigation of Keçeci Numbers via Neutrosophic Set Theory and Hyperreal Spaces. OSF. https://doi.org/10.17605/OSF.IO/VMK82
 
 Keçeci, M. (2025). Geometric Interpretations of Keçeci Numbers with Neutrosophic and Hyperreal Numbers. Zenodo. https://doi.org/10.5281/zenodo.16344232
 
 Keçeci, M. (2025). Keçeci Sayılarının Nötrosofik ve Hipergerçek Sayılarla Geometrik Yorumlamaları. Open Science Articles (OSAs), Zenodo. https://doi.org/10.5281/zenodo.16343568
 
-Keçeci, M. (2025). adnus [Data set]. Science Output Articles (OSOAs), OSF. https://doi.org/10.17605/OSF.IO/9C26Y
+Keçeci, M. (2025). adnus [Data set]. OSF. https://doi.org/10.17605/OSF.IO/9C26Y
 
 Keçeci, M. (2025). adnus [Data set]. Open Work Flow Articles (OWFAs), WorkflowHub. https://doi.org/10.48546/workflowhub.datafile.23.1
 
@@ -275,11 +320,11 @@ Keçeci, M. (2025). oresmej [Data set]. Open Work Flow Articles (OWFAs), Workflo
 
 Keçeci, M. (2025). oresmej. Open Science Articles (OSAs), Zenodo. https://doi.org/10.5281/zenodo.15874178
 
-Keçeci,  M. (2025). Analysing the Dynamic and Static Structures of Keçeci and Oresme Sequences. Authorea. https://doi.org/10.22541/au.175199926.64529709/v1
+Keçeci, M. (2025). Analysing the Dynamic and Static Structures of Keçeci and Oresme Sequences. Authorea. https://doi.org/10.22541/au.175199926.64529709/v1
 
-Keçeci,  M. (2025). Dynamic Sequences Versus Static Sequences: Keçeci and Oresme Numbers in Focus. Preprints. https://doi.org/10.20944/preprints202507.0781.v1
+Keçeci, M. (2025). Dynamic Sequences Versus Static Sequences: Keçeci and Oresme Numbers in Focus. Preprints. https://doi.org/10.20944/preprints202507.0781.v1
 
-Keçeci, M. (2025). Mobility and Constancy in Mathematical Sequences: A Study on Keçeci and Oresme Numbers. Science Output Articles (OSOAs), OSF. https://doi.org/10.17605/osf.io/68r4v
+Keçeci, M. (2025). Mobility and Constancy in Mathematical Sequences: A Study on Keçeci and Oresme Numbers. OSF. https://doi.org/10.17605/osf.io/68r4v
 
 Keçeci, Mehmet (2025). Dynamic and Static Approaches in Mathematics: Investigating Keçeci and Oresme Sequences. Open Science Knowledge Articles (OSKAs), Knowledge Commons. https://doi.org/10.17613/gbdgx-d8y63
 
@@ -305,7 +350,7 @@ Keçeci, M. (2025). Nodal-Line Semimetals: Unlocking Geometric Potential in Quan
 
 Keçeci, M. (2025). From Weyl Fermions to Topological Matter: The Physics of Weyl Semimetals. Open Science Knowledge Articles (OSKAs), Knowledge Commons. https://doi.org/10.17613/p79v7-kje79
 
-Keçeci, M. (2025). Weyl Semimetals: Unveiling Novel Electronic Structures and Topological Properties. Open Work Flow Articles (OWFAs), WorkflowHub. https://doi.org/10.48546/workflowhub.document.35.3
+Keçeci, M. (2025). Weyl Semimetals: Unveiling Novel Electronic Structures and Topological Properties. Open Work Flow Articles (OWFAs), WorkflowHub. https://doi.org/10.48546/workflowhub.document.35.4
 
 Keçeci, M. (2025). When Nodes Have an Order: The Keçeci Layout for Structured System Visualization. HAL open science. https://hal.science/hal-05143155; https://doi.org/10.13140/RG.2.2.19098.76484
 
@@ -313,7 +358,7 @@ Keçeci, M. (2025). The Keçeci Layout: A Cross-Disciplinary Graphical Framework
 
 Keçeci, M. (2025). Beyond Traditional Diagrams: The Keçeci Layout for Structural Thinking. Open Science Knowledge Articles (OSKAs), Knowledge Commons. https://doi.org/10.17613/v4w94-ak572
 
-Keçeci, M. (2025, July 3). The Keçeci Layout: A Structural Approach for Interdisciplinary Scientific Analysis. Science Output Articles (OSOAs), OSF. https://doi.org/10.17605/OSF.IO/9HTG3
+Keçeci, M. (2025, July 3). The Keçeci Layout: A Structural Approach for Interdisciplinary Scientific Analysis. OSF. https://doi.org/10.17605/OSF.IO/9HTG3
 
 Keçeci, M. (2025). Beyond Topology: Deterministic and Order-Preserving Graph Visualization with the Keçeci Layout. Open Work Flow Articles (OWFAs), WorkflowHub. https://doi.org/10.48546/workflowhub.document.34.4
 
@@ -423,11 +468,19 @@ Keçeci, M. (2005, May). Konformal invaryant Fujii modelinin instanton tipi tam 
 
 Keçeci, M. (2002, September 16–20). Exact instanton-like solution conformal invariant of Fujii model, construct for four-dimensional and subderivative [Conference presentation]. Presented at Working Group II, Turkish Nonlinear Science Working Group, Karaburun/Izmir, Türkiye. https://dx.doi.org/10.13140/RG.2.1.1638.0964
 
-Keçeci, M. (2001). Konformal Spinör Alan Teorileri [Conformal Spinor Field Theories] [Master's thesis, Gebze Technical University]. YÖK National Thesis Center. https://tez.yok.gov.tr/UlusalTezMerkezi/tezSorguSonucYeni.jsp (Thesis No: 109951)
+Keçeci, M. (2001). Konformal Spinör Alan Teorileri [Conformal Spinor Field Theories] [Master's thesis, Gebze Technical University]. YÖK National Thesis Center. https://tez.yok.gov.tr/UlusalTezMerkezi/giris.jsp (Thesis No: 109951)
+
+Resmî YÖK: 
+KEÇECİ, M. (2001). Konforal spinör alan teorileri (Tez No. 109951) [Yüksek lisans tezi, GEBZE YÜKSEK TEKNOLOJİ ENSTİTÜSÜ]. Ulusal Tez Merkezi. https://tez.yok.gov.tr/UlusalTezMerkezi/giris.jsp
+Not: Tezin adı YÖK sistemine yanlış geçmiştir: "Konforal", "Konformal" olacaktır.
 
 ---
 
 # Technical Report
+
+Keçeci, M. (2026). Mittag-Leffler ve Prabhakar Fonksiyonlarının Python'da Güvenli ve Doğru Hesaplanması. Open Science Articles (OSAs), Zenodo. https://doi.org/10.5281/zenodo.23550353
+
+Keçeci, M. (2026). Gelecek Nesil Yapay Zeka Sistemleri için Bellek Mimarilerinde Paradigma Değişimi. Open Science Articles (OSAs), Zenodo. https://doi.org/10.5281/zenodo.23463618
 
 Keçeci, M. (2026). Keçeci Fraktalları ile Dalga Saçılmasının Modellenmesi. Zenodo. https://doi.org/10.5281/zenodo.18359915
 
@@ -437,7 +490,17 @@ Keçeci, M. (2026). Microbenchmark Performance Analysis: Python 3.15.0a3 vs 3.11
 
 ---
 
-# Yazılım/Software
+# Yazılım/Software/Animation/Image/Table/Other
+
+Keçeci, M. (2026). mlfp. Open Science Articles (OSAs), Zenodo. https://doi.org/10.5281/zenodo.23549172
+
+Keçeci, M. (2026). kececicurve (Version V1) [Data set]. Open Dataverse Articles (ODAs), Harvard Dataverse. https://doi.org/10.7910/DVN/BWKWOY
+
+Keçeci, M. (2026). gridshape. https://github.com/WhiteSymmetry/gridshape
+
+Keçeci, M. (2026). kececicurve. IEEE Dataport. https://dx.doi.org/10.21227/s756-cy21 
+
+Keçeci, M. (2026). Keçeci Eğrisi Üzerinde Dalga Yoğunluğu [Animation]. https://doi.org/10.13140/RG.2.2.16364.53125
 
 Keçeci, M. (2026). kececicurve. Open Science Articles (OSAs), Zenodo. https://doi.org/10.5281/zenodo.19696338
 
@@ -515,7 +578,7 @@ Keçeci, M.. (2021). Türkish Lira. Zenodo. https://doi.org/10.5281/zenodo.47241
 
 
 ---
-    
+   
 # International Papers:
 
 164\. Keçeci, M. (2001). The Keçeci-Fujii Model Derived from Akdeniz-Dane Model: 2n-Dimensional Instanton Solutions, Higher-Derivative Interactions and Quantum Information Applications. Open Science Articles (OSAs), Zenodo. https://doi.org/10.5281/zenodo.18399634
@@ -550,7 +613,7 @@ Keçeci, M.. (2021). Türkish Lira. Zenodo. https://doi.org/10.5281/zenodo.47241
 
 149\. Keçeci, M. (2025). Deterministic Visualization of Distribution Power Grids: Integration of Power Grid Model and Keçeci Layout. Open Science Articles (OSAs), Zenodo. https://doi.org/10.5281/zenodo.16934620
 
-147\. Keçeci, M. (2025). An Interactive Tool for Graph Theory Education: Exploring the Hamiltonian Problem with Z3 and the Keçeci Layout. Open Science Output Articles (OSOAs), OSF.	 https://doi.org/10.17605/OSF.IO/HZU8Y 
+147\. Keçeci, M. (2025). An Interactive Tool for Graph Theory Education: Exploring the Hamiltonian Problem with Z3 and the Keçeci Layout. OSF.	 https://doi.org/10.17605/OSF.IO/HZU8Y 
 
 146\. Keçeci, M. (2025). The Hamiltonian Problem in Graph Theory Education: An Interactive Approach Using Z3 and the Keçeci Layout. Open Science Knowledge Articles (OSKAs), Knowledge Commons. https://doi.org/10.17613/mvq42-h4262
 
@@ -560,9 +623,9 @@ Keçeci, M.. (2021). Türkish Lira. Zenodo. https://doi.org/10.5281/zenodo.47241
 
 143\. Keçeci, M. (2025). A Novel Tool for Graph Theory Education: Interactive Exploration of the Hamiltonian Problem with Z3 and the Keçeci Layout. Open Science Articles (OSAs), Zenodo. https://doi.org/10.5281/zenodo.16920991
 
-142\. Keçeci, M. (2025). Z3 ve Keçeci Layout ile Hamilton Problemi. ResearchGate.	https://doi.org/10.13140/RG.2.2.23316.97924
+142\. Keçeci, M. (2025). Z3 ve Keçeci Layout ile Hamilton Problemi. ResearchGate.	https://doi.org/10.13140/RG.2.2.23316.97924 
 
-140\. Keçeci, M. (2025). Graf Teorisi Eğitiminde Yeni Bir Araç: Z3 ve Keçeci Layout ile Hamilton Probleminin İnteraktif Keşfi. Open Science Output Articles (OSOAs), OSF.	https://doi.org/10.17605/OSF.IO/E23US 
+140\. Keçeci, M. (2025). Graf Teorisi Eğitiminde Yeni Bir Araç: Z3 ve Keçeci Layout ile Hamilton Probleminin İnteraktif Keşfi. OSF.	https://doi.org/10.17605/OSF.IO/E23US 
 
 139\. Keçeci, M. (2025). Graf Teorisi Eğitiminde Z3 ve Keçeci Layout ile Hamilton Problemi. Open Science Knowledge Articles (OSKAs), Knowledge Commons. https://doi.org/10.17613/g5r9k-ksb90
 
@@ -586,13 +649,13 @@ Keçeci, M.. (2021). Türkish Lira. Zenodo. https://doi.org/10.5281/zenodo.47241
 
 127\.	Keçeci, M. (2025). Keçeci Varsayımı'nın Hesaplanabilirliği: Sonlu Adımda Kararlı Yapıya Yakınsama Sorunu. Open Work Flow Articles (OWFAs), WorkflowHub. https://doi.org/10.48546/workflowhub.document.44.1; https://doi.org/10.48546/workflowhub.document.44.2
 
-126\.	Keçeci, M. (2025). Keçeci Varsayımı ve Dinamik Sistemler: Farklı Başlangıç Koşullarında Yakınsama ve Döngüler. Open Science Output Articles (OSOAs), OSF.	 https://doi.org/10.17605/OSF.IO/68AFN
+126\.	Keçeci, M. (2025). Keçeci Varsayımı ve Dinamik Sistemler: Farklı Başlangıç Koşullarında Yakınsama ve Döngüler. OSF.	 https://doi.org/10.17605/OSF.IO/68AFN
 
 125\.	Keçeci, M. (2025). Keçeci Varsayımı: Periyodik Çekiciler ve Keçeci Asal Sayısı (KPN) Kavramı. Open Science Knowledge Articles (OSKAs), Knowledge Commons. https://doi.org/10.17613/g60hy-egx74
 
 124\. Keçeci, M. (2025). Hilbert Space: The Mathematical Engine of Quantum Information Processing. Open Science Knowledge Articles (OSKAs), Knowledge Commons. https://doi.org/10.17613/6gagh-4dw41
 
-123\. Keçeci, M. (2025). Hilbert Space as the Geometric Foundation of Quantum Mechanics and Computing. Science Output Articles (OSOAs), OSF. https://doi.org/10.17605/OSF.IO/ZXDBK
+123\. Keçeci, M. (2025). Hilbert Space as the Geometric Foundation of Quantum Mechanics and Computing. OSF. https://doi.org/10.17605/OSF.IO/ZXDBK
 
 122\. Keçeci, M. (2025). Keçeci Varsayımı: Collatz Genelleştirmesi Olarak Çoklu Cebirsel Sistemlerde Yinelemeli Dinamikler. Open Science Articles (OSAs), Zenodo. https://doi.org/10.5281/zenodo.16702475
 
@@ -600,7 +663,7 @@ Keçeci, M.. (2021). Türkish Lira. Zenodo. https://doi.org/10.5281/zenodo.47241
 
 120\. Keçeci, M. (2025). oresmen (0.1.0). Zenodo. https://doi.org/10.5281/zenodo.16634186
 
-119\. Keçeci, M. (2025). The Signature of a Sequence: Variability and Stability in Keçeci and Oresme Numbers. ScienceOpen Preprints. https://doi.org/10.14293/PR2199.001860.v1
+119\. Keçeci, M. (2025). The Signature of a Sequence: Variability and Stability in Keçeci and Oresme Numbers. ScienceOpen Preprints. https://doi.org/10.14293/PR2199.001860.v2
 
 118\. Keçeci, M. (2025). Döngülerden Vektörleştirmeye: Harmonik Seriler için Saf Python ve JAX Performans Karşılaştırması. Authorea. https://doi.org/10.22541/au.175390609.94042878/v1
 
@@ -614,9 +677,9 @@ Keçeci, M.. (2021). Türkish Lira. Zenodo. https://doi.org/10.5281/zenodo.47241
 
 113\. Keçeci, M. (2025). Dynamic Modelling of Keçeci Numbers Based on Hyperreal Analysis and Neutrosophic Sets. Open Science Knowledge Articles (OSKAs), Knowledge Commons. https://doi.org/10.17613/n4cqw-efp22
 
-112\. Keçeci, M. (2025). Harmonik Seri Hesaplamalarının Modernizasyonu: Geleneksel Python ve JAX Arasında Bir Performans Kıyaslaması. Science Output Articles (OSOAs), OSF. https://doi.org/10.17605/OSF.IO/BT5A3
+112\. Keçeci, M. (2025). Harmonik Seri Hesaplamalarının Modernizasyonu: Geleneksel Python ve JAX Arasında Bir Performans Kıyaslaması. OSF. https://doi.org/10.17605/OSF.IO/BT5A3
 
-111\. Keçeci, M. (2025). Modernising the Computation of Harmonic Series: A Performance Benchmark between JAX and Traditional Python. Science Output Articles (OSOAs), OSF. https://doi.org/10.17605/OSF.IO/56JDU
+111\. Keçeci, M. (2025). Modernising the Computation of Harmonic Series: A Performance Benchmark between JAX and Traditional Python. OSF. https://doi.org/10.17605/OSF.IO/56JDU
 
 110\. Keçeci, M. (2025). Hesaplamalı Matematikte Verimlilik ve Sürdürülebilirlik: Harmonik Seri İçin JAX Tabanlı Bir Yaklaşım. Open Science Knowledge Articles (OSKAs), Knowledge Commons. https://doi.org/10.17613/bfw58-cbm15 
 
@@ -636,15 +699,15 @@ Keçeci, M.. (2021). Türkish Lira. Zenodo. https://doi.org/10.5281/zenodo.47241
 
 100\. Keçeci, M. (2025). Geometric Interpretations of Keçeci Numbers within Neutrosophic and Hyperreal Number Systems. Open Work Flow Articles (OWFAs), WorkflowHub. https://doi.org/10.48546/workflowhub.document.41.1
 
-97\. Keçeci, M. (2025). Keçeci Sayılarının Nötrosofik Küme Teorisi ve Hipergerçek Uzaylarda İncelenmesi. Science Output Articles (OSOAs), OSF. https://doi.org/10.17605/OSF.IO/KVCB6
+97\. Keçeci, M. (2025). Keçeci Sayılarının Nötrosofik Küme Teorisi ve Hipergerçek Uzaylarda İncelenmesi. OSF. https://doi.org/10.17605/OSF.IO/KVCB6
 
-96\. Keçeci, M. (2025). Investigation of Keçeci Numbers via Neutrosophic Set Theory and Hyperreal Spaces. Science Output Articles (OSOAs), OSF. https://doi.org/10.17605/OSF.IO/VMK82
+96\. Keçeci, M. (2025). Investigation of Keçeci Numbers via Neutrosophic Set Theory and Hyperreal Spaces. OSF. https://doi.org/10.17605/OSF.IO/VMK82
 
 95\. Keçeci, M. (2025). Geometric Interpretations of Keçeci Numbers with Neutrosophic and Hyperreal Numbers. Zenodo. https://doi.org/10.5281/zenodo.16344232
 
 94\. Keçeci, M. (2025). Keçeci Sayılarının Nötrosofik ve Hipergerçek Sayılarla Geometrik Yorumlamaları. Open Science Articles (OSAs), Zenodo. https://doi.org/10.5281/zenodo.16343568
 
-93\. Keçeci, M. (2025). adnus [Data set]. Science Output Articles (OSOAs), OSF. https://doi.org/10.17605/OSF.IO/9C26Y
+93\. Keçeci, M. (2025). adnus [Data set]. OSF. https://doi.org/10.17605/OSF.IO/9C26Y
 
 91\. Keçeci, M. (2025). adnus [Data set]. Open Work Flow Articles (OWFAs), WorkflowHub. https://doi.org/10.48546/workflowhub.datafile.23.1
 
@@ -664,11 +727,11 @@ Keçeci, M.. (2021). Türkish Lira. Zenodo. https://doi.org/10.5281/zenodo.47241
 
 79\. Keçeci, M. (2025). oresmej. Open Science Articles (OSAs), Zenodo. https://doi.org/10.5281/zenodo.15874178
 
-78\. Keçeci,  M. (2025). Analysing the Dynamic and Static Structures of Keçeci and Oresme Sequences. Authorea. https://doi.org/10.22541/au.175199926.64529709/v1
+78\. Keçeci, M. (2025). Analysing the Dynamic and Static Structures of Keçeci and Oresme Sequences. Authorea. https://doi.org/10.22541/au.175199926.64529709/v1
 
-77\. Keçeci,  M. (2025). Dynamic Sequences Versus Static Sequences: Keçeci and Oresme Numbers in Focus. Preprints. https://doi.org/10.20944/preprints202507.0781.v1
+77\. Keçeci, M. (2025). Dynamic Sequences Versus Static Sequences: Keçeci and Oresme Numbers in Focus. Preprints. https://doi.org/10.20944/preprints202507.0781.v1
 
-76\. Keçeci, M. (2025). Mobility and Constancy in Mathematical Sequences: A Study on Keçeci and Oresme Numbers. Science Output Articles (OSOAs), OSF. https://doi.org/10.17605/osf.io/68r4v
+76\. Keçeci, M. (2025). Mobility and Constancy in Mathematical Sequences: A Study on Keçeci and Oresme Numbers. OSF. https://doi.org/10.17605/osf.io/68r4v
 
 75\. Keçeci, Mehmet (2025). Dynamic and Static Approaches in Mathematics: Investigating Keçeci and Oresme Sequences. Open Science Knowledge Articles (OSKAs), Knowledge Commons. https://doi.org/10.17613/gbdgx-d8y63
 
@@ -694,7 +757,7 @@ Keçeci, M.. (2021). Türkish Lira. Zenodo. https://doi.org/10.5281/zenodo.47241
 
 62\. Keçeci, M. (2025). From Weyl Fermions to Topological Matter: The Physics of Weyl Semimetals. Open Science Knowledge Articles (OSKAs), Knowledge Commons. https://doi.org/10.17613/p79v7-kje79
 
-60\. Keçeci, M. (2025). Weyl Semimetals: Unveiling Novel Electronic Structures and Topological Properties. Open Work Flow Articles (OWFAs), WorkflowHub. https://doi.org/10.48546/workflowhub.document.35.3
+60\. Keçeci, M. (2025). Weyl Semimetals: Unveiling Novel Electronic Structures and Topological Properties. Open Work Flow Articles (OWFAs), WorkflowHub. https://doi.org/10.48546/workflowhub.document.35.4
 
 59\. Keçeci, M. (2025). When Nodes Have an Order: The Keçeci Layout for Structured System Visualization. HAL open science. https://hal.science/hal-05143155; https://doi.org/10.13140/RG.2.2.19098.76484
 
@@ -702,7 +765,7 @@ Keçeci, M.. (2021). Türkish Lira. Zenodo. https://doi.org/10.5281/zenodo.47241
 
 57\. Keçeci, M. (2025). Beyond Traditional Diagrams: The Keçeci Layout for Structural Thinking. Open Science Knowledge Articles (OSKAs), Knowledge Commons. https://doi.org/10.17613/v4w94-ak572
 
-55\. Keçeci, M. (2025, July 3). The Keçeci Layout: A Structural Approach for Interdisciplinary Scientific Analysis. Science Output Articles (OSOAs), OSF. https://doi.org/10.17605/OSF.IO/9HTG3
+55\. Keçeci, M. (2025, July 3). The Keçeci Layout: A Structural Approach for Interdisciplinary Scientific Analysis. OSF. https://doi.org/10.17605/OSF.IO/9HTG3
 
 54\. Keçeci, M. (2025). Beyond Topology: Deterministic and Order-Preserving Graph Visualization with the Keçeci Layout. Open Work Flow Articles (OWFAs), WorkflowHub. https://doi.org/10.48546/workflowhub.document.34.4
 
@@ -717,9 +780,9 @@ Keçeci, M.. (2021). Türkish Lira. Zenodo. https://doi.org/10.5281/zenodo.47241
 49\.	Keçeci, M. (2025). Keçeci Fractals. Open Work Flow Articles (OWFAs), WorkflowHub. https://doi.org/10.48546/workflowhub.document.32.2
 
 48\.	Keçeci, M. (2025). Keçeci Deterministic Zigzag Layout. Open Work Flow Articles (OWFAs), WorkflowHub. https://doi.org/10.48546/workflowhub.document.31.1
-    
+   
 47\.	Keçeci, M. (2025). Keçeci Zigzag Layout Algorithm. Authorea. June, 2025. https://doi.org/10.22541/au.175087581.16524538/v1
-    
+   
 46\.	Keçeci, M. (2025). Keçeci's Arithmetical Square. Authorea. June, 2025. https://doi.org/10.22541/au.175070836.63624913/v1
     
 45\.	Keçeci, M. (2025). Keçeci Numbers and the Keçeci Prime Number. Authorea. June, 2025. https://doi.org/10.22541/au.174890181.14730464/v1
@@ -825,8 +888,6 @@ Keçeci, M.. (2021). Türkish Lira. Zenodo. https://doi.org/10.5281/zenodo.47241
 
 1. Keçeci, M. (2025). KHA-256: A Next-Generation Cryptographic Hash Function Based on Keçeci Numbers and Mathematical Constants. Open Science Articles (OSAs), Zenodo. https://doi.org/10.5281/zenodo.18156885
 
-1. Keçeci, M. (2025). KHA-256: A Next-Generation Cryptographic Hash Function Based on Keçeci Numbers and Mathematical Constants. Open Science Articles (OSAs), Zenodo. https://doi.org/10.5281/zenodo.18156885
-
 1. Keçeci, M. (2025). KHA-256. GitHub, PyPI, Anaconda, Zenodo. https://doi.org/10.5281/zenodo.18089401 & https://github.com/WhiteSymmetry/kha256 & https://pypi.org/project/kha256 & https://anaconda.org/bilgi/kha256 
 
 1. Keçeci, M. (2025). From Chaos to Clarity: The Keçeci Layout for Order-Dependent Systems. https://doi.org/10.5281/zenodo.17665770
@@ -849,7 +910,7 @@ Keçeci, M.. (2021). Türkish Lira. Zenodo. https://doi.org/10.5281/zenodo.47241
 
 1. Keçeci, M. (2025). Deterministic Visualization of Distribution Power Grids: Integration of Power Grid Model and Keçeci Layout. Open Science Articles (OSAs), Zenodo. https://doi.org/10.5281/zenodo.16934620
 
-1.	Keçeci, M. (2025). An Interactive Tool for Graph Theory Education: Exploring the Hamiltonian Problem with Z3 and the Keçeci Layout. Open Science Output Articles (OSOAs), OSF.	 https://doi.org/10.17605/OSF.IO/HZU8Y 
+1.	Keçeci, M. (2025). An Interactive Tool for Graph Theory Education: Exploring the Hamiltonian Problem with Z3 and the Keçeci Layout. OSF.	 https://doi.org/10.17605/OSF.IO/HZU8Y 
 
 1.	Keçeci, M. (2025). The Hamiltonian Problem in Graph Theory Education: An Interactive Approach Using Z3 and the Keçeci Layout. Open Science Knowledge Articles (OSKAs), Knowledge Commons. https://doi.org/10.17613/mvq42-h4262
 
@@ -859,9 +920,9 @@ Keçeci, M.. (2021). Türkish Lira. Zenodo. https://doi.org/10.5281/zenodo.47241
 
 1.	Keçeci, M. (2025). A Novel Tool for Graph Theory Education: Interactive Exploration of the Hamiltonian Problem with Z3 and the Keçeci Layout. Open Science Articles (OSAs), Zenodo. https://doi.org/10.5281/zenodo.16920991
 
-1.	Keçeci, M. (2025). Z3 ve Keçeci Layout ile Hamilton Problemi. ResearchGate.	https://doi.org/10.13140/RG.2.2.23316.97924 
+1.	Keçeci, M. (2025). Z3 ve Keçeci Layout ile Hamilton Problemi. ResearchGate.	https://doi.org/10.13140/RG.2.2.23316.97924
 
-1.	Keçeci, M. (2025). Graf Teorisi Eğitiminde Yeni Bir Araç: Z3 ve Keçeci Layout ile Hamilton Probleminin İnteraktif Keşfi. Open Science Output Articles (OSOAs), OSF.	https://doi.org/10.17605/OSF.IO/E23US
+1.	Keçeci, M. (2025). Graf Teorisi Eğitiminde Yeni Bir Araç: Z3 ve Keçeci Layout ile Hamilton Probleminin İnteraktif Keşfi. OSF.	https://doi.org/10.17605/OSF.IO/E23US
 
 1.	Keçeci, M. (2025). Graf Teorisi Eğitiminde Z3 ve Keçeci Layout ile Hamilton Problemi. Open Science Knowledge Articles (OSKAs), Knowledge Commons. https://doi.org/10.17613/g5r9k-ksb90
 
@@ -885,13 +946,13 @@ Keçeci, M.. (2021). Türkish Lira. Zenodo. https://doi.org/10.5281/zenodo.47241
 
 1.	Keçeci, M. (2025). Keçeci Varsayımı'nın Hesaplanabilirliği: Sonlu Adımda Kararlı Yapıya Yakınsama Sorunu. Open Work Flow Articles (OWFAs), WorkflowHub. https://doi.org/10.48546/workflowhub.document.44.1; https://doi.org/10.48546/workflowhub.document.44.2
 
-1.	Keçeci, M. (2025). Keçeci Varsayımı ve Dinamik Sistemler: Farklı Başlangıç Koşullarında Yakınsama ve Döngüler. Open Science Output Articles (OSOAs), OSF.	 https://doi.org/10.17605/OSF.IO/68AFN
+1.	Keçeci, M. (2025). Keçeci Varsayımı ve Dinamik Sistemler: Farklı Başlangıç Koşullarında Yakınsama ve Döngüler. OSF.	 https://doi.org/10.17605/OSF.IO/68AFN
 
 1.	Keçeci, M. (2025). Keçeci Varsayımı: Periyodik Çekiciler ve Keçeci Asal Sayısı (KPN) Kavramı. Open Science Knowledge Articles (OSKAs), Knowledge Commons. https://doi.org/10.17613/g60hy-egx74
 
 1. Keçeci, M. (2025). Hilbert Space: The Mathematical Engine of Quantum Information Processing. Open Science Knowledge Articles (OSKAs), Knowledge Commons. https://doi.org/10.17613/6gagh-4dw41
 
-1. Keçeci, M. (2025). Hilbert Space as the Geometric Foundation of Quantum Mechanics and Computing. Science Output Articles (OSOAs), OSF. https://doi.org/10.17605/OSF.IO/ZXDBK
+1. Keçeci, M. (2025). Hilbert Space as the Geometric Foundation of Quantum Mechanics and Computing. OSF. https://doi.org/10.17605/OSF.IO/ZXDBK
 
 1. Keçeci, M. (2025). Keçeci Varsayımı: Collatz Genelleştirmesi Olarak Çoklu Cebirsel Sistemlerde Yinelemeli Dinamikler. Open Science Articles (OSAs), Zenodo. https://doi.org/10.5281/zenodo.16702475
 
@@ -899,7 +960,7 @@ Keçeci, M.. (2021). Türkish Lira. Zenodo. https://doi.org/10.5281/zenodo.47241
 
 1. Keçeci, M. (2025). oresmen (0.1.0). Zenodo. https://doi.org/10.5281/zenodo.16634186
 
-1. Keçeci, M. (2025). The Signature of a Sequence: Variability and Stability in Keçeci and Oresme Numbers. ScienceOpen Preprints. https://doi.org/10.14293/PR2199.001860.v1
+1. Keçeci, M. (2025). The Signature of a Sequence: Variability and Stability in Keçeci and Oresme Numbers. ScienceOpen Preprints. https://doi.org/10.14293/PR2199.001860.v2
 
 1. Keçeci, M. (2025). Döngülerden Vektörleştirmeye: Harmonik Seriler için Saf Python ve JAX Performans Karşılaştırması. Authorea. https://doi.org/10.22541/au.175390609.94042878/v1
 
@@ -913,9 +974,9 @@ Keçeci, M.. (2021). Türkish Lira. Zenodo. https://doi.org/10.5281/zenodo.47241
 
 1. Keçeci, M. (2025). Dynamic Modelling of Keçeci Numbers Based on Hyperreal Analysis and Neutrosophic Sets. Open Science Knowledge Articles (OSKAs), Knowledge Commons. https://doi.org/10.17613/n4cqw-efp22
 
-1. Keçeci, M. (2025). Harmonik Seri Hesaplamalarının Modernizasyonu: Geleneksel Python ve JAX Arasında Bir Performans Kıyaslaması. Science Output Articles (OSOAs), OSF. https://doi.org/10.17605/OSF.IO/BT5A3
+1. Keçeci, M. (2025). Harmonik Seri Hesaplamalarının Modernizasyonu: Geleneksel Python ve JAX Arasında Bir Performans Kıyaslaması. OSF. https://doi.org/10.17605/OSF.IO/BT5A3
 
-1. Keçeci, M. (2025). Modernising the Computation of Harmonic Series: A Performance Benchmark between JAX and Traditional Python. Science Output Articles (OSOAs), OSF. https://doi.org/10.17605/OSF.IO/56JDU
+1. Keçeci, M. (2025). Modernising the Computation of Harmonic Series: A Performance Benchmark between JAX and Traditional Python. OSF. https://doi.org/10.17605/OSF.IO/56JDU
 
 1. Keçeci, M. (2025). Hesaplamalı Matematikte Verimlilik ve Sürdürülebilirlik: Harmonik Seri İçin JAX Tabanlı Bir Yaklaşım. Open Science Knowledge Articles (OSKAs), Knowledge Commons. https://doi.org/10.17613/bfw58-cbm15 
 
@@ -935,15 +996,15 @@ Keçeci, M.. (2021). Türkish Lira. Zenodo. https://doi.org/10.5281/zenodo.47241
 
 1. Keçeci, M. (2025). Geometric Interpretations of Keçeci Numbers within Neutrosophic and Hyperreal Number Systems. Open Work Flow Articles (OWFAs), WorkflowHub. https://doi.org/10.48546/workflowhub.document.41.1
 
-1. Keçeci, M. (2025). Keçeci Sayılarının Nötrosofik Küme Teorisi ve Hipergerçek Uzaylarda İncelenmesi. Science Output Articles (OSOAs), OSF. https://doi.org/10.17605/OSF.IO/KVCB6
+1. Keçeci, M. (2025). Keçeci Sayılarının Nötrosofik Küme Teorisi ve Hipergerçek Uzaylarda İncelenmesi. OSF. https://doi.org/10.17605/OSF.IO/KVCB6
 
-1. Keçeci, M. (2025). Investigation of Keçeci Numbers via Neutrosophic Set Theory and Hyperreal Spaces. Science Output Articles (OSOAs), OSF. https://doi.org/10.17605/OSF.IO/VMK82
+1. Keçeci, M. (2025). Investigation of Keçeci Numbers via Neutrosophic Set Theory and Hyperreal Spaces. OSF. https://doi.org/10.17605/OSF.IO/VMK82
 
 1. Keçeci, M. (2025). Geometric Interpretations of Keçeci Numbers with Neutrosophic and Hyperreal Numbers. Zenodo. https://doi.org/10.5281/zenodo.16344232
 
 1. Keçeci, M. (2025). Keçeci Sayılarının Nötrosofik ve Hipergerçek Sayılarla Geometrik Yorumlamaları. Open Science Articles (OSAs), Zenodo. https://doi.org/10.5281/zenodo.16343568
 
-1. Keçeci, M. (2025). adnus [Data set]. Science Output Articles (OSOAs), OSF. https://doi.org/10.17605/OSF.IO/9C26Y
+1. Keçeci, M. (2025). adnus [Data set]. OSF. https://doi.org/10.17605/OSF.IO/9C26Y
 
 1. Keçeci, M. (2025). adnus [Data set]. Open Work Flow Articles (OWFAs), WorkflowHub. https://doi.org/10.48546/workflowhub.datafile.23.1
 
@@ -967,7 +1028,7 @@ Keçeci, M.. (2021). Türkish Lira. Zenodo. https://doi.org/10.5281/zenodo.47241
 
 1. Keçeci,  M. (2025). Dynamic Sequences Versus Static Sequences: Keçeci and Oresme Numbers in Focus. Preprints. https://doi.org/10.20944/preprints202507.0781.v1
 
-1. Keçeci, M. (2025). Mobility and Constancy in Mathematical Sequences: A Study on Keçeci and Oresme Numbers. Science Output Articles (OSOAs), OSF. https://doi.org/10.17605/osf.io/68r4v
+1. Keçeci, M. (2025). Mobility and Constancy in Mathematical Sequences: A Study on Keçeci and Oresme Numbers. OSF. https://doi.org/10.17605/osf.io/68r4v
 
 1. Keçeci, Mehmet (2025). Dynamic and Static Approaches in Mathematics: Investigating Keçeci and Oresme Sequences. Open Science Knowledge Articles (OSKAs), Knowledge Commons. https://doi.org/10.17613/gbdgx-d8y63
 
@@ -993,7 +1054,7 @@ Keçeci, M.. (2021). Türkish Lira. Zenodo. https://doi.org/10.5281/zenodo.47241
 
 1. Keçeci, M. (2025). From Weyl Fermions to Topological Matter: The Physics of Weyl Semimetals. Open Science Knowledge Articles (OSKAs), Knowledge Commons. https://doi.org/10.17613/p79v7-kje79
 
-1. Keçeci, M. (2025). Weyl Semimetals: Unveiling Novel Electronic Structures and Topological Properties. Open Work Flow Articles (OWFAs), WorkflowHub. https://doi.org/10.48546/workflowhub.document.35.3
+1. Keçeci, M. (2025). Weyl Semimetals: Unveiling Novel Electronic Structures and Topological Properties. Open Work Flow Articles (OWFAs), WorkflowHub. https://doi.org/10.48546/workflowhub.document.35.4
 
 1. Keçeci, M. (2025). When Nodes Have an Order: The Keçeci Layout for Structured System Visualization. HAL open science. https://hal.science/hal-05143155; https://doi.org/10.13140/RG.2.2.19098.76484
 
@@ -1001,7 +1062,7 @@ Keçeci, M.. (2021). Türkish Lira. Zenodo. https://doi.org/10.5281/zenodo.47241
 
 1. Keçeci, M. (2025). Beyond Traditional Diagrams: The Keçeci Layout for Structural Thinking. Open Science Knowledge Articles (OSKAs), Knowledge Commons. https://doi.org/10.17613/v4w94-ak572
 
-1. Keçeci, M. (2025, July 3). The Keçeci Layout: A Structural Approach for Interdisciplinary Scientific Analysis. Science Output Articles (OSOAs), OSF. https://doi.org/10.17605/OSF.IO/9HTG3
+1. Keçeci, M. (2025, July 3). The Keçeci Layout: A Structural Approach for Interdisciplinary Scientific Analysis. OSF. https://doi.org/10.17605/OSF.IO/9HTG3
 
 1. Keçeci, M. (2025). Beyond Topology: Deterministic and Order-Preserving Graph Visualization with the Keçeci Layout. Open Work Flow Articles (OWFAs), WorkflowHub. https://doi.org/10.48546/workflowhub.document.34.4
 
@@ -1084,12 +1145,12 @@ Keçeci, M.. (2021). Türkish Lira. Zenodo. https://doi.org/10.5281/zenodo.47241
 1. Keçeci, M. (2025). Grikod2 [Data set]. Open Work Flow Articles (OWFAs), WorkflowHub. https://doi.org/10.48546/workflowhub.datafile.13.1
 
 1. Keçeci, M. (2025, May 6). Grikod2. Zenodo. https://doi.org/10.5281/zenodo.15352206
-   
+
 1. Keçeci, M. (2025). Grikod [Data set]. Open Work Flow Articles (OWFAs), WorkflowHub. https://doi.org/10.48546/workflowhub.datafile.12.2 
 
 1. Keçeci, M. (2025, May 6). Grikod. Zenodo. https://doi.org/10.5281/zenodo.12731345
 
-1. Garrett, J., Luis, E., Peng, H.-H., Cera, T., Gobinathj, Borrow, J., Keçeci, M., Splines, Iyer, S., Liu, Y., cjw, & Gasanov, M. (2022–2023). garrettj403/SciencePlots (Versions 2.1.1, 2.1.0, 2.0.1) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.10206719  (v2.1.1); https://doi.org/10.5281/zenodo.7986336  (v2.1.0); https://doi.org/10.5281/zenodo.7394724  (v2.0.1)
+1. Garrett, J., Luis, E., Peng, H.-H., Cera, T., Gobinathj, Borrow, J., Keçeci, M., Splines, Iyer, S., Liu, Y., cjw, & Gasanov, M. (2022–2023). garrettj403/SciencePlots (Versions 2.1.1, 2.1.0, 2.0.1) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.10206719 (v2.1.1); https://doi.org/10.5281/zenodo.7986336 (v2.1.0); https://doi.org/10.5281/zenodo.7394724 (v2.0.1)
 
 1. Keçeci, M. (2021). The Next Stop: Future Planet Walks. In SEDS Space Arts 2021, Global Art Competition, Sri Lanka. https://doi.org/10.13140/RG.2.2.21394.12482
 
@@ -1138,6 +1199,8 @@ Keçeci, M.. (2021). Türkish Lira. Zenodo. https://doi.org/10.5281/zenodo.47241
 1. https://www.mendeley.com/catalogue/c9a6e1d9-965e-3a1e-969a-6b5f240c0638/
 
 1. https://www.scopus.com/authid/detail.uri?authorId=39762289000
+
+1. https://isni.org/isni/0000000530972211
 
 ---
 
@@ -1249,358 +1312,356 @@ Keçeci, M.. (2021). Türkish Lira. Zenodo. https://doi.org/10.5281/zenodo.47241
 
 1. https://www.blurb.com/user/mkececi
 
-1. https://www.amazon.com/stores/Mehmet-Ke%C3%A7eci/author/B00WH281P0
-
 1. https://www.kobo.com/us/en/ebook/dusunduren-alntlar
 
 1. https://www.lulu.com/spotlight/mkececi
 
 1. https://www.overdrive.com/creators/937291/mehmet-kececi
 
-1. https://books.apple.com/us/author/mehmet-ke%C3%A7eci/id1014080843
-
-1. https://draft2digital.com/book/894352
-
-1. https://draft2digital.com/book/2932509
-
-1. https://www.smashwords.com/profile/view/mkececi
+1. https://www.amazon.com/stores/Mehmet-Ke%C3%A7eci/author/B00WH281P0 (achive)
 
 ---
 
-# Scientific Links:
+# Scientific & General Links:
 
 1. https://orcid.org/0000-0001-9937-9839
-
 1. https://www.researchgate.net/profile/Mehmet-Kececi
-
-1. https://independent.academia.edu/MehmetKececi
-
+1. https://independent.academia.edu/mkececi
 1. https://dergipark.org.tr/tr/pub/@mkececi
-
 1. https://www.webofscience.com/wos/author/record/H-7476-2014
-
 1. https://inspirehep.net/authors/1361774
-
 1. https://scholar.google.com/citations?user=PleXSXMAAAAJ
-
 1. https://www.scopus.com/authid/detail.uri?authorId=39762289000
-   
 1. https://commons.datacite.org/orcid.org/0000-0001-9937-9839
-
 1. https://profiles.impactstory.org/u/0000-0001-9937-9839
-
 1. https://europepmc.org/authors/0000-0001-9937-9839
-   
+1. https://nanohub.org/members/321995
+1. https://cv.hal.science/mehmet-kececi
+1. https://isni.org/isni/0000000530972211
+1. https://sciprofiles.com/profile/mkececi
+1. https://wakelet.com/@mkececi
+1. https://medium.com/@mkececi 
+1. https://www.growkudos.com/profile/Mehmet_Ke%C3%A7eci 
+1. https://anaconda.org/bilgi 
+1. https://pypi.org/user/WhiteSymmetry 
+1. https://github.com/WhiteSymmetry
+1. https://osf.io/j9f5c/ 
+1. https://www.goodreads.com/author/show/12062046.Mehmet_Ke_eci 
+1. https://hcommons.org/members/mkececi
+1. https://hackaday.io/pages/884180
+1. https://www.producthunt.com/@mkecheci
+1. https://loop.frontiersin.org/people/905355/overview
+1. https://portfolium.com/mkececi
 
-   # Scientific IDs
+
+# Scientific IDs
 
 1. Web of Science ResearcherID: H-7476-2014
-
 1. ORCID: 0000-0001-9937-9839
-
 1. Scopus Author ID: 39762289000
-
 1. Loop profile: 905355
-
 1. SciProfiles: 110585
-
 1. Ciência ID: 411D- 32F4-237F
-
 1. Google Scholar: PleXSXMAAAAJ
-   
+1. ISNI: 0000000530972211
+
 ---
 
 # Internships, Courses, Certificates
 
-1. Quantum Computing & Programming, QSilver Workshop, QPloand, QWORLD, Fundacja Quantum AI, QSilver36-1, March 2026
-2. Quantum Anneling, QCobalt Workshop, QCobalt8-10, QPakistan, QWorld, October 2025
-3. Quantum Sensing Workshop, Building Quantum Foundation QBarsaat 2025, Quantum Sensing Workshop1-3, QPakistan, QWorld, October 2025
-4.	2025 Quantum Program, The Washington Institute for STEM, Entrepreneurship and Research, Badge ID: 049a61e1-4dfe-415c-a788-9faebf0aa085, 08/21/2025	 https://www.virtualbadge.io/certificate-validator?credential=049a61e1-4dfe-415c-a788-9faebf0aa085 
-5.	Module 5. Quantum Algorithms for Nonlinear Problems, The Washington Institute for STEM, Entrepreneurship and Research, 08/11/2025, 
+1. Mentoring Programme – IEC Member mentees, IEC Academy & Capacity Building, 9 Oct. 2026.
+1. New IEC Standardization Expert, IEC Academy & Capacity Building, 9 Oct. 2026.
+1. Online Standards Development (authoring), IEC Academy & Capacity Building, 9 Oct. 2026.
+1. Introduction to Quantum Computing, Quandela Hub, Oct. 06, 2026. https://training.quandela.com/certificate/CERT-2026-H66BJHMP
+1. AMD ROCm Certified Associate, AMD AI Academy, Oct 06, 2026-Oct 06, 2028. https://www.credly.com/badges/16e4dc1e-6222-4218-8446-1b73af4e8ebd
+1. Digital well-being by design: a whole-school approach, 2026, https://www.europeanschoolnetacademy.eu/certificates/1c76e9c17b6e4606bea89104061f456c
+1. AI on AMD, 11 Sep 2026, AMD AI Academy, https://academy.amd.com/certs/31042/D2B26D1D192A43549C46508592F73776166320.pdf
+1. AI Agents 101: Building AI Agents with MCP and Open-Source Inference, 11 Sep 2026, AMD AI Academy, https://academy.amd.com/certs/31042/D2B26D1D192A43549C46508592F73776166281.pdf
+1. Develocity Build Analysis and Optimization, DPE University: Gradle Inc., July 5, 2026, Yeterlilik Kimliği (ID): 6ae5b67a-afb2-40ed-808b-8b84877c8332
+1. Quantum Computing & Programming, QNickel Workshop, QPoland, Fundacja Quantum AI, QWorld, Qiskit, QNickel26-5, May 2026.
+1. Certificate of Appreciation. This certificate is proudly. Presented to Mehmet Keçeci in recognition of exceptional professionalism, timely feedback, and thoughtful academic evaluation during the peer-review process of the manuscript titled: "...". icSmartGrid 2026, Suceava/Romania.
+1. Quantum Computing & Programming, QSilver Workshop, QPloand, QWORLD, Fundacja Quantum AI, QSilver36-1, March 2026.
+6. Quantum Anneling, QCobalt Workshop, QCobalt8-10, QPakistan, QWorld, October 2025
+7. Quantum Sensing Workshop, Building Quantum Foundation QBarsaat 2025, Quantum Sensing Workshop1-3, QPakistan, QWorld, October 2025.
+8. 2025 Quantum Program, The Washington Institute for STEM, Entrepreneurship and Research, Badge ID: 049a61e1-4dfe-415c-a788-9faebf0aa085, 08/21/2025.	 https://www.virtualbadge.io/certificate-validator?credential=049a61e1-4dfe-415c-a788-9faebf0aa085 
+9. Module 5. Quantum Algorithms for Nonlinear Problems, The Washington Institute for STEM, Entrepreneurship and Research, 08/11/2025.
 https://www.virtualbadge.io/certificate-validator?credential=04d261e1-943e-40d9-b454-6600d8d87d42
-6.	Module 2. Quantum Algorithms to Solve Partial Differential Equations, The Washington Institute for STEM, Entrepreneurship and Research, 06/08/2025,	 https://www.virtualbadge.io/certificate-validator?credential=f58c5aa0-8734-44a7-b5f5-28be52f72ddd 
-7.	PennyLane LCU Challenge at the Womanium & Wiser Quantum Program 2025, July 2025. https://cloud.pennylane.ai/profiles/ob/certificates/permalink/a7f8a33a-e192-43b7-9d25-1ff65162ae59 
-8.	Introduction to PennyLane Certificate, PennyLane, 30.06.2025,	 https://pennylane.ai/profile/mkececi/certificate/introduction-to-pennylane 
-9.	Introduction to Quantum Computing, Completion certificate, D-Wave, 21.06.2025
-10.	Introduction to Artificial Intelligence (2023), LinkedIn Learning, National Association of State Boards of Accountancy (NASBA), 18.06.2025,
+10. Module 2. Quantum Algorithms to Solve Partial Differential Equations, The Washington Institute for STEM, Entrepreneurship and Research, 06/08/2025, https://www.virtualbadge.io/certificate-validator?credential=f58c5aa0-8734-44a7-b5f5-28be52f72ddd
+11. PennyLane Trotterization Challenge at the Womanium & Wiser Quantum Program 2025, August 2025. https://cloud.pennylane.ai/profiles/ob/certificates/permalink/724c1d2e-85d2-42d3-98c3-a98e88e3aaf7
+12. PennyLane LCU Challenge at the Womanium & Wiser Quantum Program 2025, July 2025. https://cloud.pennylane.ai/profiles/ob/certificates/permalink/a7f8a33a-e192-43b7-9d25-1ff65162ae59
+13. Introduction to PennyLane Certificate, PennyLane, June 2025. https://cloud.pennylane.ai/profiles/ob/certificates/permalink/93269c1d-8f1c-429e-be94-3f9f3ac2a111
+14. QHack 2024 Coding Challenge Completionist, March 2024. https://cloud.pennylane.ai/profiles/ob/certificates/permalink/45fd53e4-dc95-4849-add2-5ad26fb7b764
+15. Introduction to Quantum Computing, Completion certificate, D-Wave, 21.06.2025
+16. Introduction to Artificial Intelligence (2023), LinkedIn Learning, National Association of State Boards of Accountancy (NASBA), 18.06.2025.
 https://www.linkedin.com/learning/certificates/47b23dc546a920aa98f813617e795e8ea9e034f99ad58a78cc68e794c72d5eac &
 https://www.linkedin.com/learning/certificates/bfd9e11dc7c9a6044f5074f2bd5dbf6bd48e4688f539a650f8a3686fcd7d7538 
-11.	Learning AI Through Visualization, Columbia+, 150372189, June 16, 2025,
-https://badges.plus.columbia.edu/4e747f60-0ebc-423c-a7ac-ff8ab8da3f0d 
-12.	Quantum Computing & Programming, Diploma Number: QNickel20-50, CRS4, QWorld, QItaly, DLAB, April 2025
-13.	Quantitative Techniques, Columbia+, 139237802, April 6, 2025,	 https://badges.plus.columbia.edu/18f4fbec-2b56-41b0-8460-f4a61a58d5ed
-14.	Quantum Computing & Programming, Diploma Number: QBronze153-27, QWorld, Qiskit, CRS4, DLAB, QItaly153, February 2025
-15.	Destek AFAD Gönüllüsü Eğitimi, 25 saat, 10-14.02.2025, Katılım Belgesi, Belge No: 32184, Ümraniye AFAD, İstanbul, T.C. İstanbul Valiliği İl Afet ve Acil Durum Müdürlüğü, 14.02.2025
-16.	İşyerlerinde Yangın Risklerinin Yönetimi Eğitimi, 24 saat, Başarı Belgesi, İstanbul Sanayi Odası (Istanbul Chamber of Industry), İSO Akademi, Belgeyi Onaylayan: Murat Çalışır, Belge No: ISG-00224-379, 15.10.2024 – 14.01.2025
-17.	Elements of Quantum Computing and Programming, QCourse501-2-88, QWorld, September 2024- December 2024
-18.	Gradle Build Caching with Develocity, Gradle Inc., Diploma Number: d1a09899-d943-4235-b5a7-1fed0d3a2e11, 2024
-19.	Gönüllü Oryantasyon Semineri, Türk Kızılay Akademi, Diploma Number: sJacJt6FFB
-20.	Kızılay Uyum Eğitimi, Türk Kızılay Akademi, Belge No: zs1Sl3NaVS, 31 Aralık 2024
-21.	NASA-National Aeronautics and Space Administration, NASA Open Science
-22.	Basics of Quantum Information, IBM, 01.11.2024, Diploma Number: 6155bf93-65f9-4b1f-9640-5ca7380b4a87
-23.	Mendeley Advisor, 2024
-24.	Practical Introduction to Quantum-Safe Cryptography, IBM, 2024, Diploma Number: 57832e33-eb4b-4542-94a6-00f5650a9a92
-25.	Ingenii QML for Medical Imaging Course, 25.11.2024
-26.	Ingenii Quantum Machine Learning Fundamentals Course, 08.10.2024
-27.	Quantum with String Diagrams, Diploma Number: Quantum with String Diagrams1-16, Quantum Barsaat 2024, QWorld & QPakistan, August 2024
-28.	QCobalt, Quantum Annealing, Quantum Barsaat 2024, QWorld & QPakistan, Diploma Number: QCobalt6-18, July 2024
-29.	QBronze Using Qiskit, Quantum Computing & Programming, Quantum Barsaat 2024, QWorld & QPakistan & Qiskit, Diploma Number: QBronze137-25, July 2024
-30.	QPrep: Preparation for Quantum Computing & Programming, Quantum Barsaat 2024, QWorld & QPakistan, Diploma Number: QPrep14-32, July 2024
-31.	Quantum Annealing, QClass23/24, Diploma Number: QCobalt4-21, University of Latvia Faculty of Computing, QWorld, May 2024
-32.	Topological Quantum Computing, QClass23/24, Diploma Number: QTitanium1-28, University of Latvia Faculty of Computing, CQTech, QWorld, May 2024
-33.	Quantum Error Correction (QEC), QClass23/24, Diploma Number: QZinc2-27, University of Latvia Faculty of Computing, QWorld, May 2024
-34.	QHack 2024 Coding Challenge Completionist, ID: 45fd53e4-dc95-4849-add2-5ad26fb7b764, Xanadu, 2024.03.05
-35.	Elements of Quantum Computing and Programming. QCourse501-1 Certificate, QCourse501-1-107, QClass23/24, QWorld, Sept. 23-Jan. 2024
-36.	Womanium Global Quantum Sensing Training Program, Womanium Global Quantum Program 2023, ID: 35199426, 08.11.2023
-37.	Quantum Computing Hardware Certificate, Global Quantum Program, Womanium, 2023
-38.	Quantum Computing & Programming, Womanium Global Quantum Program, QNickel Diploma, Womanium, QWorld, QNickel7-52, 2023
-39.	Introduction to Programming with Neutral Atoms Certificate, QuEra Computing Inc. & Womanium, July'23
-40.	Quantum Key Distribution (QKD), QMercury Diploma, Womanium Global Quantum Program 2023, Womanium, QWorld, QMercury1-78, 2023
-41.	Quantum Error Correction (QEC), Womanium Global Quantum Program, QWorld, QZinc1-156, 2023
-42.	Quantum Computing Software Certificate, Womanium Quantum Global Quantum Program, 2023
-43.	QHack 2023 Certificate (Advanced), Xanadu, 2023
+17. Learning AI Through Visualization, Columbia+, 150372189, June 16, 2025,
+https://badges.plus.columbia.edu/4e747f60-0ebc-423c-a7ac-ff8ab8da3f0d
+18. Quantum Computing & Programming, Diploma Number: QNickel20-50, CRS4, QWorld, QItaly, DLAB, April 2025.
+19. Quantitative Techniques, Columbia+, 139237802, April 6, 2025.	 https://badges.plus.columbia.edu/18f4fbec-2b56-41b0-8460-f4a61a58d5ed
+20. Quantum Computing & Programming, Diploma Number: QBronze153-27, QWorld, Qiskit, CRS4, DLAB, QItaly153, February 2025
+21. Temel Yangın Bilgisi, T.C. İstanbul Valiliği İl Afet ve Acil Durum Müdürlüğü, AFAD, 18.02.2025, Sertifika: d7d2124759490
+22. Destek AFAD Gönüllüsü Eğitimi, 25 saat, 10-14.02.2025, Katılım Belgesi, Belge No: 32184, Ümraniye AFAD, İstanbul, T.C. İstanbul Valiliği İl Afet ve Acil Durum Müdürlüğü, 14.02.2025
+23. İşyerlerinde Yangın Risklerinin Yönetimi Eğitimi, 24 saat, Başarı Belgesi, İstanbul Sanayi Odası (Istanbul Chamber of Industry), İSO Akademi, Belgeyi Onaylayan: Murat Çalışır, Belge No: ISG-00224-379, 15.10.2024 – 14.01.2025
+24. Elements of Quantum Computing and Programming, QCourse501-2-88, QWorld, September 2024- December 2024
+25. Gradle Build Caching with Develocity, DPE University: Gradle Inc., Diploma Number: d1a09899-d943-4235-b5a7-1fed0d3a2e11, 2024
+26. Gönüllü Oryantasyon Semineri, Türk Kızılay Akademi, Diploma Number: sJacJt6FFB
+27. Kızılay Uyum Eğitimi, Türk Kızılay Akademi, Belge No: zs1Sl3NaVS, 31 Aralık 2024
+28. NASA-National Aeronautics and Space Administration, NASA Open Science
+29. Mendeley Advisor, 2024.
+30. Practical Introduction to Quantum-Safe Cryptography, IBM, Nov 2, 2024, Diploma Number: 57832e33-eb4b-4542-94a6-00f5650a9a92
+31. Basics of Quantum Information, IBM, Nov 1, 2024, Diploma Number: 6155bf93-65f9-4b1f-9640-5ca7380b4a87
+32. Quantum Business Foundations, IBM, Oct 31, 2024, Diploma Number: 4f629c23-0b19-40bf-a1c5-d9f268c94699
+33. Variational Algorithm Design, IBM, Oct 30, 2024, Diploma Number: 492863ba-5624-48c0-8af0-6d13a70e47e0
+34. Ingenii QML for Medical Imaging Course, 25.11.2024
+35. Ingenii Quantum Machine Learning Fundamentals Course, 08.10.2024
+36. Quantum with String Diagrams, Diploma Number: Quantum with String Diagrams1-16, Quantum Barsaat 2024, QWorld & QPakistan, August 2024
+37. QCobalt, Quantum Annealing, Quantum Barsaat 2024, QWorld & QPakistan, Diploma Number: QCobalt6-18, July 2024
+38. QBronze Using Qiskit, Quantum Computing & Programming, Quantum Barsaat 2024, QWorld & QPakistan & Qiskit, Diploma Number: QBronze137-25, July 2024
+39. QPrep: Preparation for Quantum Computing & Programming, Quantum Barsaat 2024, QWorld & QPakistan, Diploma Number: QPrep14-32, July 2024
+40. Quantum Annealing, QClass23/24, Diploma Number: QCobalt4-21, University of Latvia Faculty of Computing, QWorld, May 2024
+41. Topological Quantum Computing, QClass23/24, Diploma Number: QTitanium1-28, University of Latvia Faculty of Computing, CQTech, QWorld, May 2024
+42. Quantum Error Correction (QEC), QClass23/24, Diploma Number: QZinc2-27, University of Latvia Faculty of Computing, QWorld, May 2024
+43. QHack 2024 Coding Challenge Completionist, ID: 45fd53e4-dc95-4849-add2-5ad26fb7b764, Xanadu, 2024.03.05
+44. Elements of Quantum Computing and Programming. QCourse501-1 Certificate, QCourse501-1-107, QClass23/24, QWorld, Sept. 23-Jan. 2024
+45. Womanium Global Quantum Sensing Training Program, Womanium Global Quantum Program 2023, ID: 35199426, 08.11.2023
+46. Quantum Computing Hardware Certificate, Global Quantum Program, Womanium, 2023
+47. Quantum Computing & Programming, Womanium Global Quantum Program, QNickel Diploma, Womanium, QWorld, QNickel7-52, 2023
+48. Introduction to Programming with Neutral Atoms Certificate, QuEra Computing Inc. & Womanium, July'23
+49. Quantum Key Distribution (QKD), QMercury Diploma, Womanium Global Quantum Program 2023, Womanium, QWorld, QMercury1-78, 2023
+50. Quantum Error Correction (QEC), Womanium Global Quantum Program, QWorld, QZinc1-156, 2023
+51. Quantum Computing Software Certificate, Womanium Quantum Global Quantum Program, 2023
+52. QHack 2023 Certificate (Advanced), Xanadu, 2023
 https://mcusercontent.com/725f07a1d1a4337416c3129fd/images/df50a12c-8605-99c3-4a6f-a6223364cd3c.png	
-44.	41.	From Qubits to Quantum Computers, Womanium Quantum 2022: Global Quantum Computing & Entrepreneurship Program, Womanium Quantum Computing Hardware Program, Number: 35199426, Womanium, 2022
-45.	Quantum Computing & Programming, Womanium Global Quantum Computing & Entrepreneurship Program, Diploma Number: QSilver14-50, QWorld, Aug 2022
-46.	Monkeypox: Introductory course for African outbreak contexts, OpenWHO, WHO, 05.25.2022
-47.	Monkeypox: Epidemiology, preparedness and response for African outbreak contexts, OpenWHO, WHO, 05.25.2022
-48.	İşyerlerinde Acil Durum Yönetimi, ISG-2021-280952, İstanbul Sanayi Odası (Istanbul Chamber of Industry), İSO, İSOAkademi, 11.2021-12.2021
-49.	Quantum Computing & Programming, Diploma Number: QBronze72-27, QWorld, Qiskit, QTurkey, December 2021
-50.	Quantum Computing & Programming, Diploma Number: QBronze65-19, QWorld, Qiskit, QLibya, September 2021
-51.	Quantum Computing & Programming, QBronze (QBronze65-19, QLibya, 2021 & QBronze72-27, QTürkiye, 2021 & QBronze137-25, QPakistan, 2024 & QBronze153-27, QItaly, 2025), QSilver (QSilver4-8, QTürkiye & QSilver7, QPakistan & QSilver12, QLibya, QSilver14-50 (<Womanium Quantum>)), QWorld, 2021-22; Quantum Computing Hardware Certificate, Womanium Quantum 2022: Global Quantum Computing & Entrepreneurship Program
-52.	IEEE Quantum AI Sustainability Symposium, IEEE Quantum, September 01, 2021
-53.	Inclusion & Diversity in scientific publishing: why it’s a requirement, not a choice, 26.08.2021, Elsevier
-54.	Introduction to Quantum Computing, 08.25.2021, by Yassin Marco, Udemy
-55.	Microsoft Esports Leader, Microsoft Education, 24.08.2021
-56.	Quantum Engineering: Photonics in Quantum Computing and Quantum Networking, IEEE
-57.	Quantum, July 28, 2021
-58.	Mote Certified Educator, 27.07.2021
-59.	Create an E-book Cover Using Canva, 26.07.2021, Coursera, ID: FKT59GZXJQPS,	 https://www.coursera.org/account/accomplishments/certificate/FKT59GZXJQPS 
-60.	Disaster Awareness Training (Afet Farkındalık Eğitimi), Kocaeli AFAD, 06.07.2021
-61.	Understanding Disaster Risks, 26.07.2021, Republic of Türkiye Ministry of Interior Disaster and Emergency Management (AFAD)
-62.	Certified, Kızılay (Red Crescent), 2021
-63.	Basic Training for ISO 45001:2018 Occupational Health & Safety Management Systems, Sigmacert, 09.05.202
-64.	Theme 1: Uniting Funders, Doers, and Custodians of Research to Strategically and Comprehensively Advance Quality Gender Research for SDGs, Elsevier, 2021
-65.	Sustainable Development Goals for Researchers, Elsevier, 2021
-66.	Social impact, Elsevier, 2021
-67.	Going through peer review, Elsevier, 2021
-68.	Becoming a peer reviewer, Elsevier, 2021
-69.	Certified Peer Reviewer Course, Elsevier, 2021
-70.	Fundamentals of peer review, Elsevier, 2021
-71.	Newsela Certified Educator Program, Newsela Learning, 18.01.2021	 https://verify.skilljar.com/c/p552dp5oqc5y 
-72.	WeVideo Expert Creator, 2021
-73.	Wakelet Community Leader, 2020
-74.	0.504x: Sorting Truth from Fiction: Civic Online Reasoning, 16.11.2020, edX & MITx https://courses.edx.org/certificates/045b69cbc5ce45ba87f5736e2d3068cf
-75.	ISO 9001:2015 Kalite Yönetim Sistemi Temel Eğitimi (Quality Management System Basic Training), Sigmacert, 05.11.2020
-76.	Certified Edjineer, 2020
-77.	Sountrap Certified Educator & Expert, 2020
-78.	Adobe Creative Educator (Trendsetter, 12 Certificates, 13 Badges), 2020
-79.	Julia Academy (JuliaAcademy, 12 Certificates), https://juliaacademy.com:
-    
-•	Computational Modeling in Julia with Applications to the COVID-19 Pandemic, Serial No: cert_trp9nnhj, 2023-05-12
-
-•	Julia Programming for Nervous Beginners, Award No: cert_vmvc2blk, 2023-05-12
-
-•	Decision Making Under Uncertainty with POMDPs.jl, Certificate No: cert_cwwmvx9h, 2023-05-12
-
-•	Introduction to DataFrames.jl, Serial No: cert_bxsbnq51, 2023-05-12
-
-•	Introduction to DataFrames.jl (v1.1.1), Serial No. cert_t5zmkddp, 2023-05-12
-
-•	Julia for Data Science, Certificate No: cert_vz5jt0pw, 2020-09-28
-
-•	Parallel Computing, Certificate No: cert_kq5d7d0d, 2020-05-04
-
-•	Deep Learning with Flux.jl, 2020-05-04
-
-•	The world of Machine Learning with Knet, Certificate No: cert_1mb4904n, 2020-04-07
-
-•	Foundations of Machine Learning, Certificate No: cert_08zvss5s, 2020-03-02
-
-•	Introduction to Julia (for programmers), Award No: cert_mqqx8txq, 2020-03-02
-
-•	Getting Started With JuliaAcademy, 2020-03-02
-
-78.	Learning Python, Sep 20, 2020, LinkedIn Learning, Certificate Id:	  Ad8kqQiVh5o8TYDezjyyeWaHuCpB, https://www.linkedin.com/learning/certificates/be80476d7cceb1ae0b14736dcdab70d163a6b339815af5ad73dbf0f44d9ad41e  
-79.	Time Management: Working from Home, Sep 15, 2020, LinkedIn Learning & Program: PMI®  (Project Management Institute, Inc.) Registered Education Provider, Provider ID: #4101,  Certificate No: AbgVkahYuljE01qnSVd6D-3XaeG7, PDUs/Contact Hours: 1.25, Activity #:  100020003926 & Field of Study: Personal Development, Program: National Association of State  Boards of Accountancy (NASBA), Registry ID: #140940, Certificate No:  AXFs33FrKhz4w7OTBsSCuSGEz5JR, Continuing Professional Education Credit (CPE): 2.20, https://www.linkedin.com/learning/certificates/048fd7c6079df7c079fa6fa64648d2a9dfec1e4dcd7a5ed8e524ee7afa8e6fda 
-80.	BTK Academy (3 Participation Certificates, 4 Completed Courses), 2020 (Google Dijital Vatandaşlık ve Çevrim İçi Güvenlik, Bilgi Teknolojileri İletişim Kurumu, BTK Akademi, 10.09.2020)
-81.	Nearpod Certified Educator, 18.08.2020
-82.	Azure Quantum Developer Workshop, The Azure Quantum Team, 2020
-83.	Make your data accessible -It's Not FAIR! Improving Data Publishing Practices in Research,
-84.	Elsevier, 2020
-85.	Building trust and engagement in peer review, Elsevier, 2020
-86.	How to prepare a proposal for a review article, Elsevier, 2020
-87.	Beginners’ guide to writing a manuscript in LaTeX, Elsevier, 2020
-88.	Certificate of Excellence, Elsevier, 2020
-89.	How to design effective figures for review articles, Elsevier, 2020
-90.	Fundamentals of manuscript preparation, Elsevier, 2020
-91.	How to write an abstract and improve your article, Elsevier, 2020
-92.	Guide to reference managers: How to effectively manage your references, Elsevier, 2020
-93.	Systematic reviews 101, Technical Writing Skills, Elsevier, 2020
-94.	Using proper manuscript language, Writing Skills, Elsevier
-95.	How to turn your thesis into an article, Writing Skills, Elsevier
-96.	10 tips for writing a truly terrible journal article, Writing Skills, Elsevier
-97.	Techniques for Publishing in Transformative Ground-Breaking Journals, Cell Press, Elsevier
-98.	Strengthening Research Capabilities Remotely, Cell Press, Elsevier
-99.	How to prepare your manuscript, Fundamentals of Manuscript Preparation, Elsevier
-100.	Structuring your article correctly, Fundamentals of Manuscript Preparation, Elsevier
-101.	How to review a manuscript, Becoming a Peer Reviewer, Elsevier
-102.	Efficient Literature Search (Physical Sciences), Elsevier Türkiye Webinar
-103.	Efficient Journal Selection (Physical Sciences), Elsevier Türkiye Webinar
-104.	Efficient Research Area Discovery (Physical Sciences), Elsevier Türkiye Webinar
-105.	Mendeley New Tools, Elsevier Türkiye Webinar
-106.	Scientific Literature Discovery for Undergraduate Student, Elsevier Türkiye Webinar
-107.	Scientific Literature Discovery for Undergraduate Students, Elsevier Türkiye Webinar
-108.	ORSAM Summer School on Middle Eastern Affairs, 21-24.09.2020
-109.	ePROTECT Respiratory Infections, May 8, 2020, OpenWHO, World Health Organization
-110.	Mechanical Ventilation for COVID-19, 16.04.2020, Harvard Medical School is accredited by the Accreditation Council for Continuing Medical Education (ACCME®) to provide continuing medical education for physicians.
-111.	Personal Stress Management Program, 11.04.2020, Ministry of Interior, Disaster and Emergency Management Directorate (AFAD)
-112.	Crisis Management Program, 10.04.2020, Ministry of Interior, Disaster and Emergency Management Directorate (AFAD)
-113.	Leadership Program, 08.04.2020, Ministry of Interior, Disaster and Emergency Management
-114.	Directorate (AFAD)
-115.	COVID-19: Operational Planning Guidelines and COVID-19 Partners Platform to support country preparedness and response, March 29, 2020, OpenWHO, World Health Organization
-116.	How to learn a language, Kiron, 2020
-117.	Introduction to Psychology, Psychological First Aid (PFA), Kiron, 2020
-118.	Nodes Program Used in Search and Rescue Activities, 28.01.2020, Ministry of Interior, Disaster and Emergency Management Directorate (AFAD)
-119.	Disaster Awareness Training Program for Individuals and Families, 28.01.2020, Ministry of Interior, Disaster and Emergency Management Directorate (AFAD)
-120.	Flipgrid Certified Educator, 2019
-121.	Unleash creativity with MakeCode and Minecraft: Education Edition & My M. Journey, Code Builder, Example M. Lesson, Classroom Management, Multiplayer, World Setup, Microsoft, 2018
-122.	Physical computing for the non-computer science educator, Microsoft, 2018
-123.	Computational Thinking and its importance in education, Microsoft, 2018
-124.	How to Infuse Computational Thinking in your Teaching with Maker Challenges, Microsoft, 2018
-125.	Getting started with Azure for Education, Microsoft Education, 2018
-126.	OneNote Staff Notebook: Tools for staff collaboration, Microsoft, 2017
-127.	OneNote Class Notebook: A teacher's all-in-one notebook for students, Microsoft, 2017
-128.	Getting Started with OneNote, Microsoft, 2017
-129.	Streamline efficiency with Office 365 apps, Microsoft, 2017
-130.	Microsoft Forms: Creating Authentic Assessments, Microsoft, 2017
-131.	Teach Student-Led Computer Science Advocacy, Microsoft, 2017
-132.	Working with a visual learning tool (Sensavis). Microsoft, 2017
-133.	Microsoft Innovative Educator Expert 2017-2021
-134.	Microsoft Master Trainer, 2016-2021
-135.	Skype in the Classroom Expert. Microsoft, 2017
-136.	LEGO® MINDSTORMS® Education EV3. Microsoft, 2017
-137.	LEGO® MINDSTORMS® Education EV3 - In the Classroom. Microsoft, 2017
-138.	LEGO® MINDSTORMS® Education EV3 – Programming. Microsoft, 2017
-139.	LEGO® MINDSTORMS® Education EV3 - Getting Started. Microsoft, 2017
-140.	Create a world of tomorrow in your classroom with Windows 10, 2017
-141.	Game Development Crash Course w/Solar2D: Fast and EASY!, 02.23.2017, by J.A. Whye, Udemy
-142.	Build and Deploy Your First Decentralized App with Etherem, 12.10.2017, by Gary Simon, Udemy
-143.	Best Online Excel Training | Best Shortcuts in 30 mins, 02.24.2017, by Yoda Learning, Udemy
-144.	Deploying Android Apps to Different App Stores - Correctly!, 02.26.2017, by Jason Low, Udemy
-145.	How to Create Your Udemy Course, 02.24.2017, by Udemy Instructor Team, Udemy
-146.	Adobe Presenter ile Powerpointlerden Elearning yapalım, 02.24.2017, by Ercan Altuğ Yılmaz, Udemy
-147.	Udemy LIVE 2016, 02.24.2017, by Udemy Instructor Team, Udemy
-148.	How to Self-Study English Online, 02.24.2017, by Nikki Joslin, Udemy
-149.	Lean In Presents: Centered Leadership, 03.06.2017, by Joanna Barsh, LeanIn Foundation, Udemy
-150.	El Islam: Una Religión de Paz, 03.06.2017, by Claudia Ruiz Arriola, Udemy
-151.	The biography of Prophet Muhammad part 1, 03.12.2017, by Islamic Guidance, Udemy
-152.	CK-12 Certified Educator. CK-12 Foundation, 2018-2022
-153.	Summer School 101 & 201. Microsoft, 2017
-154.	Windows 10 and Classroom Agility. Microsoft, 2017
-155.	Introduction to Microsoft Teams, Microsoft, 2017
-156.	The Student Teacher Education Program, Microsoft, 2017
-157.	Reimagine the writing process with Microsoft in Education, Microsoft, 2017
-158.	Creating a digitally inclusive learning community, Microsoft, 2017
-159.	Microsoft DevOps200.3: Continuous Integration and Continuous Deployment, 10.06.2017, Certification Number: 49bde4faf53f40abb6b0ac51961fc451
-160.	Training teachers to author accessible content. Microsoft, 2017
-161.	Problem-Based Learning. Microsoft, 2017
-162.	Online Marketing Basic Training. TOBB, İŞKUR, ÇSGB Ministry confirmed (Türkiye), Google Dijital Atölye (Digital Garage), 2017 (Dijital Pazarlamanın Temelleri, Google Dijital Atölye, Google EMEA, IAB Europe, Certificate No: LBB N26 W8Q)
-163.	Teaching Sustainable Development Goals. Microsoft, 2017
-164.	Introduction to Kodu. Microsoft, 2017
-165.	TweetMeet. Microsoft, 2017
-166.	Make What's Next Through Collaboration, Citizenship, and Creative Thinking. Microsoft, 2017
-167.	Design, Deploy & Transform Workshop. Microsoft, 2017
-168.	MIE Trainer. Microsoft, 2016
-169.	Teacher academy: Windows 10. Microsoft, 2016
-170.	Digital Inking with Surface. Microsoft, 2016 145. Digital Citizenship. Microsoft, 2016
-171.	Step up to Computer Science.
-172.	Occupational Safety Specialist, OSS-C, Ministry of Labour and Social Security of the
-173.	Republic of Türkiye, 2016
-174.	Certified Microsoft Innovative Educator. Microsoft, 2016
-175.	Teacher academy: Windows 10. Microsoft, 2016
-176.	Digital Inking with Surface. Microsoft, 2016
-177.	Digital Citizenship. Microsoft, 2016
-178.	Step up to Computer Science. Microsoft, 2016
-179.	Amplifying Student Voice. Microsoft, 2016 154. Microsoft Imagine Academy. Microsoft, 2016
-180.	Prepare to Teach Creative Coding Through Games and Apps. Microsoft, 2016
-181.	Teacher Academy: Office 365. Microsoft, 2016
-182.	Introduction to Microsoft Classroom. Microsoft, 2016
-183.	Hour of Code: Facilitation Training and Lots of Resources! Microsoft, 2016
-184.	Teacher Academy: OneNote, The Ultimate Collaboration Tool. Microsoft, 2016
-185.	Technology Enriched Instruction. Microsoft, 2016 161. Educator Community Contributor. Microsoft, 2016 162. Educator Community Influencer. Microsoft, 2016
-186.	21st Century Learning Design. Microsoft, 2016
-187.	Microsoft in Education. Microsoft, 2016
-188.	Microsoft in the Classroom. Microsoft, 2016
-189.	MIE Trainer Academy Learning Path. Microsoft, 2016
-190.	Teaching with Technology 2016. Microsoft, 2016
-191.	Teaching with Technology Basics. Microsoft, 2016
-192.	Minecraft Certified Educator, Minecraft, 2016
-193.	Certified Web Solutions Provider: Web Çözümleri Sağlayıcısı Sertifikası, ResellerClub University, 2016
-194.	Occupational Safety and Health (OSH, Marmara University), 2015
-195.	120 Hour English Course (Dilko), 2005
-196.	Master Computer Teacher Certificate from M.E.B. (National Education Ministry), 2000
-197.	Expert Computer Teacher Certificate from Governorship (Yalova & Istanbul), 2000
-198.	Pedagogical Formation (University of Kocaeli), 1998
-199.	Astronomy Course (University of Ege), 1997
-200.	720 Hour English Course (University of Kocaeli), 1993-1994
-201.	Electric Counter Attention T.E.K. (Türkiye Electric Corporation) (Internship), 1993
-202.	Enamelled Wire Production, EMTEL (Internship), 1992
-203.	Arabic Language Certificate I., II. Level, Egypt, Arab Radio, 1991
-204.	~1000 Badges & Certificates: 79 Elsevier, PennyLane (3 Certificate, 22 Badges) (https://pennylane.ai/profile/mkececi), B+C Microsoft Education 858 modules, 516 badges, 95 trophies, 1 reputation (https://learn.microsoft.com/en-us/users/mkececi/), 16 MVA, 30 Google, 3 ResellerClub, 3 Firefox, 1 WordPress, 3 Minecraft, 7 Fedora, 43 Spiceworks, 10 Edmodo, 27B+1C European Schoolnet, 30 Sociabble, 12 Udemy, 21 Brighttalk, 4 OpenWHO, Columbia+ (2C, 6B, https://badges.plus.columbia.edu/profile/mehmetkeeci404433/wallet), LinkedIn Learning (8C), Badgelist (27B, https://badgelist.com/u/mkececi), Credly (28B,	 https://www.credly.com/users/mkececi), BTK Akademi (5C), Accredible (5 C+B,	 https://www.credential.net/profile/mkececi/wallet), Parchment Digital Badges (151B, https://badges.parchment.com/public/collections/55f6069cb6a8861abd957632b5a465a9) etc.
+53. From Qubits to Quantum Computers, Womanium Quantum 2022: Global Quantum Computing & Entrepreneurship Program, Womanium Quantum Computing Hardware Program, Number: 35199426, Womanium, 2022
+54. Quantum Computing & Programming, Womanium Global Quantum Computing & Entrepreneurship Program, Diploma Number: QSilver14-50, QWorld, Aug 2022
+55. Monkeypox: Introductory course for African outbreak contexts, OpenWHO, WHO, 05.25.2022
+56. Monkeypox: Epidemiology, preparedness and response for African outbreak contexts, OpenWHO, WHO, 05.25.2022
+57. İşyerlerinde Acil Durum Yönetimi, ISG-2021-280952, İstanbul Sanayi Odası (Istanbul Chamber of Industry), İSO, İSOAkademi, 11.2021-12.2021
+58. Quantum Computing & Programming, Diploma Number: QBronze72-27, QWorld, Qiskit, QTurkey, December 2021
+59. Quantum Computing & Programming, Diploma Number: QBronze65-19, QWorld, Qiskit, QLibya, September 2021
+60. Quantum Computing & Programming, QBronze (QBronze65-19, QLibya, 2021 & QBronze72-27, QTürkiye, 2021 & QBronze137-25, QPakistan, 2024 & QBronze153-27, QItaly, 2025), QSilver (QSilver4-8, QTürkiye & QSilver7, QPakistan & QSilver12, QLibya, QSilver14-50 (<Womanium Quantum>)), QWorld, 2021-22; Quantum Computing Hardware Certificate, Womanium Quantum 2022: Global Quantum Computing & Entrepreneurship Program
+61. IEEE Quantum AI Sustainability Symposium, IEEE Quantum, September 01, 2021
+62. Inclusion & Diversity in scientific publishing: why it’s a requirement, not a choice, 26.08.2021, Elsevier
+63. Introduction to Quantum Computing, 08.25.2021, by Yassin Marco, Udemy
+64. Microsoft Esports Leader, Microsoft Education, 24.08.2021
+65. Quantum Engineering: Photonics in Quantum Computing and Quantum Networking, IEEE
+66. Quantum, July 28, 2021
+67. Mote Certified Educator, 27.07.2021
+68. Create an E-book Cover Using Canva, 26.07.2021, Coursera, ID: FKT59GZXJQPS, https://www.coursera.org/account/accomplishments/certificate/FKT59GZXJQPS
+69. Disaster Awareness Training (Afet Farkındalık Eğitimi), Kocaeli AFAD, 06.07.2021
+70. Understanding Disaster Risks, 26.07.2021, Republic of Türkiye Ministry of Interior Disaster and Emergency Management (AFAD), Certified, Kızılay (Red Crescent), 2021
+71. Basic Training for ISO 45001:2018 Occupational Health & Safety Management Systems, Sigmacert, 09.05.2020
+72. Theme 1: Uniting Funders, Doers, and Custodians of Research to Strategically and Comprehensively Advance Quality Gender Research for SDGs, Elsevier, 2021
+73. Sustainable Development Goals for Researchers, Elsevier, 2021
+74. Social impact, Elsevier, 2021
+75. Going through peer review, Elsevier, 2021
+76. Becoming a peer reviewer, Elsevier, 2021
+77. Certified Peer Reviewer Course, Elsevier, 2021
+78. Fundamentals of peer review, Elsevier, 2021
+79. Newsela Certified Educator Program, Newsela Learning, 18.01.2021, https://verify.ar.com/c/p552dp5oqc5y
+80. WeVideo Expert Creator, 2021
+81. Wakelet Community Leader, 2020
+82. 0.504x: Sorting Truth from Fiction: Civic Online Reasoning, 16.11.2020, edX & MITx, https://courses.edx.org/certificates/045b69cbc5ce45ba87f5736e2d3068cf
+83. ISO 9001:2015 Kalite Yönetim Sistemi Temel Eğitimi (Quality Management System Basic Training), Sigmacert, 05.11.2020
+84. Certified Edjineer, 2020
+85. Sountrap Certified Educator & Expert, 2020
+86. Adobe Creative Educator (Trendsetter, 12 Certificates, 13 Badges), 2020
+84.Julia Academy (JuliaAcademy, 12 Certificates), https://juliaacademy.com:
+    • Computational Modeling in Julia with Applications to the COVID-19 Pandemic, Serial No: cert_trp9nnhj, 2023-05-12 
+    • Julia Programming for Nervous Beginners, Award No: cert_vmvc2blk, 2023-05-12
+    • Decision Making Under Uncertainty with POMDPs.jl, Certificate No: cert_cwwmvx9h, 2023-05-12
+    • Introduction to DataFrames.jl, Serial No: cert_bxsbnq51, 2023-05-12
+    • Introduction to DataFrames.jl (v1.1.1), Serial No. cert_t5zmkddp, 2023-05-12
+    • Julia for Data Science, Certificate No: cert_vz5jt0pw, 2020-09-28
+    • Parallel Computing, Certificate No: cert_kq5d7d0d, 2020-05-04
+    • Deep Learning with Flux.jl, 2020-05-04
+    • The world of Machine Learning with Knet, Certificate No: cert_1mb4904n, 2020-04-07
+    • Foundations of Machine Learning, Certificate No: cert_08zvss5s, 2020-03-02
+    • Introduction to Julia (for programmers), Award No: cert_mqqx8txq, 2020-03-02
+    • Getting Started With JuliaAcademy, 2020-03-02
+87. Learning Python, Sep 20, 2020, LinkedIn Learning, Certificate Id:	  Ad8kqQiVh5o8TYDezjyyeWaHuCpB, https://www.linkedin.com/learning/certificates/be80476d7cceb1ae0b14736dcdab70d163a6b339815af5ad73dbf0f44d9ad41e  
+88. Time Management: Working from Home, Sep 15, 2020, LinkedIn Learning & Program: PMI®  (Project Management Institute, Inc.) Registered Education Provider, Provider ID: #4101,  Certificate No: AbgVkahYuljE01qnSVd6D-3XaeG7, PDUs/Contact Hours: 1.25, Activity #:  100020003926 & Field of Study: Personal Development, Program: National Association of State  Boards of Accountancy (NASBA), Registry ID: #140940, Certificate No:  AXFs33FrKhz4w7OTBsSCuSGEz5JR, Continuing Professional Education Credit (CPE): 2.20, https://www.linkedin.com/learning/certificates/048fd7c6079df7c079fa6fa64648d2a9dfec1e4dcd7a5ed8e524ee7afa8e6fda 
+89. BTK Academy (3 Participation Certificates, 4 Completed Courses), 2020 (Google Dijital Vatandaşlık ve Çevrim İçi Güvenlik, Bilgi Teknolojileri İletişim Kurumu, BTK Akademi, 10.09.2020)
+90. Nearpod Certified Educator, 18.08.2020
+91. Azure Quantum Developer Workshop, The Azure Quantum Team, 2020
+92. Make your data accessible -It's Not FAIR! Improving Data Publishing Practices in Research,
+93. Elsevier, 2020
+94. Building trust and engagement in peer review, Elsevier, 2020
+95. How to prepare a proposal for a review article, Elsevier, 2020
+96. Beginners’ guide to writing a manuscript in LaTeX, Elsevier, 2020
+97. Certificate of Excellence, Elsevier, 2020
+98. How to design effective figures for review articles, Elsevier, 2020
+99. Fundamentals of manuscript preparation, Elsevier, 2020
+100. How to write an abstract and improve your article, Elsevier, 2020
+101. Guide to reference managers: How to effectively manage your references, Elsevier, 2020
+102. Systematic reviews 101, Technical Writing Skills, Elsevier, 2020
+103. Using proper manuscript language, Writing Skills, Elsevier
+104. How to turn your thesis into an article, Writing Skills, Elsevier
+105. 10 tips for writing a truly terrible journal article, Writing Skills, Elsevier
+106. Techniques for Publishing in Transformative Ground-Breaking Journals, Cell Press, Elsevier
+107. Strengthening Research Capabilities Remotely, Cell Press, Elsevier
+108. How to prepare your manuscript, Fundamentals of Manuscript Preparation, Elsevier
+109. Structuring your article correctly, Fundamentals of Manuscript Preparation, Elsevier
+110. How to review a manuscript, Becoming a Peer Reviewer, Elsevier
+111. Efficient Literature Search (Physical Sciences), Elsevier Türkiye Webinar
+112. Efficient Journal Selection (Physical Sciences), Elsevier Türkiye Webinar
+113. Efficient Research Area Discovery (Physical Sciences), Elsevier Türkiye Webinar
+114. Mendeley New Tools, Elsevier Türkiye Webinar
+115. Scientific Literature Discovery for Undergraduate Student, Elsevier Türkiye Webinar
+116. Scientific Literature Discovery for Undergraduate Students, Elsevier Türkiye Webinar
+117. ORSAM Summer School on Middle Eastern Affairs, 21-24.09.2020
+118. ePROTECT Respiratory Infections, May 8, 2020, OpenWHO, World Health Organization
+119. Mechanical Ventilation for COVID-19, 16.04.2020, Harvard Medical School is accredited by the Accreditation Council for Continuing Medical Education (ACCME®) to provide continuing medical education for physicians.
+120. Personal Stress Management Program (Kişisel Stres Yönetimi), 11.04.2020, Ministry of Interior, Disaster and Emergency Management Directorate (AFAD), a846815659490
+121. Crisis Management Program (Kriz Yönetimi), 10.04.2020, Ministry of Interior, Disaster and Emergency Management Directorate (AFAD), b9fee16959490
+122. Leadership Program (Liderlik), 08.04.2020, Ministry of Interior, Disaster and Emergency Management Directorate (AFAD), 0c7a25859490
+123. COVID-19: Operational Planning Guidelines and COVID-19 Partners Platform to support country preparedness and response, March 29, 2020, OpenWHO, World Health Organization
+124. How to learn a language, Kiron, 2020
+125. Introduction to Psychology, Psychological First Aid (PFA), Kiron, 2020
+126. Nodes Program Used in Search and Rescue Activities, 28.01.2020, Ministry of Interior, Disaster and Emergency Management Directorate (AFAD)
+127. Disaster Awareness Training Program for Individuals and Families, 28.01.2020, Ministry of Interior, Disaster and Emergency Management Directorate (AFAD)
+128. 1. Meteorit Araştırmaları Çalıştayı Katılım Belgesi, Türk Meteorit Çalışma Grubu, 21-22.06.2019
+129. Flipgrid Certified Educator, 2019
+130. Unleash creativity with MakeCode and Minecraft: Education Edition & My M. Journey, Code Builder, Example M. Lesson, Classroom Management, Multiplayer, World Setup, Microsoft, 2018
+131. Physical computing for the non-computer science educator, Microsoft, 2018
+132. Computational Thinking and its importance in education, Microsoft, 2018
+133. How to Infuse Computational Thinking in your Teaching with Maker Challenges, Microsoft, 2018
+134. Getting started with Azure for Education, Microsoft Education, 2018
+135. OneNote Staff Notebook: Tools for staff collaboration, Microsoft, 2017
+136. OneNote Class Notebook: A teacher's all-in-one notebook for students, Microsoft, 2017
+137. Getting Started with OneNote, Microsoft, 2017
+138. Streamline efficiency with Office 365 apps, Microsoft, 2017
+139. Microsoft Forms: Creating Authentic Assessments, Microsoft, 2017
+140. Teach Student-Led Computer Science Advocacy, Microsoft, 2017
+141. Working with a visual learning tool (Sensavis). Microsoft, 2017
+142. Microsoft Innovative Educator Expert 2017-2021
+143. Microsoft Master Trainer, 2016-2021
+144. Skype in the Classroom Expert. Microsoft, 2017
+145. LEGO® MINDSTORMS® Education EV3. Microsoft, 2017
+146. LEGO® MINDSTORMS® Education EV3 - In the Classroom. Microsoft, 2017
+147. LEGO® MINDSTORMS® Education EV3 – Programming. Microsoft, 2017
+148. LEGO® MINDSTORMS® Education EV3 - Getting Started. Microsoft, 2017
+149. Create a world of tomorrow in your classroom with Windows 10, 2017
+150. Game Development Crash Course w/Solar2D: Fast and EASY!, 02.23.2017, by J.A. Whye, Udemy
+151. Build and Deploy Your First Decentralized App with Etherem, 12.10.2017, by Gary Simon, Udemy
+152. Best Online Excel Training | Best Shortcuts in 30 mins, 02.24.2017, by Yoda Learning, Udemy
+153. Deploying Android Apps to Different App Stores - Correctly!, 02.26.2017, by Jason Low, Udemy
+154. How to Create Your Udemy Course, 02.24.2017, by Udemy Instructor Team, Udemy
+155. Adobe Presenter ile Powerpointlerden Elearning yapalım, 02.24.2017, by Ercan Altuğ Yılmaz, Udemy
+156. Udemy LIVE 2016, 02.24.2017, by Udemy Instructor Team, Udemy
+157. How to Self-Study English Online, 02.24.2017, by Nikki Joslin, Udemy
+158. Lean In Presents: Centered Leadership, 03.06.2017, by Joanna Barsh, LeanIn Foundation, Udemy
+159. El Islam: Una Religión de Paz, 03.06.2017, by Claudia Ruiz Arriola, Udemy
+160. The biography of Prophet Muhammad part 1, 03.12.2017, by Islamic Guidance, Udemy
+161. CK-12 Certified Educator. CK-12 Foundation, 2018-2022
+162. Summer School 101 & 201. Microsoft, 2017
+163. Windows 10 and Classroom Agility. Microsoft, 2017
+164. Introduction to Microsoft Teams, Microsoft, 2017
+165. The Student Teacher Education Program, Microsoft, 2017
+166. Reimagine the writing process with Microsoft in Education, Microsoft, 2017
+167. Creating a digitally inclusive learning community, Microsoft, 2017
+168. Microsoft DevOps200.3: Continuous Integration and Continuous Deployment, 10.06.2017, Certification Number: 49bde4faf53f40abb6b0ac51961fc451
+169. Training teachers to author accessible content. Microsoft, 2017
+170. Problem-Based Learning. Microsoft, 2017
+171. Online Marketing Basic Training. TOBB, İŞKUR, ÇSGB Ministry confirmed (Türkiye), Google Dijital Atölye (Digital Garage), 2017 (Dijital Pazarlamanın Temelleri, Google Dijital Atölye, Google EMEA, IAB Europe, Certificate No: LBB N26 W8Q)
+172. Teaching Sustainable Development Goals. Microsoft, 2017
+173. Introduction to Kodu. Microsoft, 2017
+174. TweetMeet. Microsoft, 2017
+175. Make What's Next Through Collaboration, Citizenship, and Creative Thinking. Microsoft, 2017
+176. Design, Deploy & Transform Workshop. Microsoft, 2017
+177. MIE Trainer. Microsoft, 2016
+178. Teacher academy: Windows 10. Microsoft, 2016
+179. Digital Inking with Surface. Microsoft, 2016 145. Digital Citizenship. Microsoft, 2016
+180. Step up to Computer Science.
+181. Occupational Safety Specialist, OSS-C, Ministry of Labour and Social Security of the
+182. Republic of Türkiye, 2016
+183. Certified Microsoft Innovative Educator. Microsoft, 2016
+184. Teacher academy: Windows 10. Microsoft, 2016
+185. Digital Inking with Surface. Microsoft, 2016
+186. Digital Citizenship. Microsoft, 2016
+187. Step up to Computer Science. Microsoft, 2016
+188. Amplifying Student Voice. Microsoft, 2016 154. Microsoft Imagine Academy. Microsoft, 2016
+189. Prepare to Teach Creative Coding Through Games and Apps. Microsoft, 2016
+190. Teacher Academy: Office 365. Microsoft, 2016
+191. Introduction to Microsoft Classroom. Microsoft, 2016
+192. Hour of Code: Facilitation Training and Lots of Resources! Microsoft, 2016
+193. Teacher Academy: OneNote, The Ultimate Collaboration Tool. Microsoft, 2016
+194. Technology Enriched Instruction. Microsoft, 2016 161. Educator Community Contributor. Microsoft, 2016 162. Educator Community Influencer. Microsoft, 2016
+195. 21st Century Learning Design. Microsoft, 2016
+196. Microsoft in Education. Microsoft, 2016
+197. Microsoft in the Classroom. Microsoft, 2016
+198. MIE Trainer Academy Learning Path. Microsoft, 2016
+199. Teaching with Technology 2016. Microsoft, 2016
+200. Teaching with Technology Basics. Microsoft, 2016
+201. Minecraft Certified Educator, Minecraft, 2016
+202. Certified Web Solutions Provider: Web Çözümleri Sağlayıcısı Sertifikası, ResellerClub University, 2016
+203. Occupational Safety and Health (OSH, Marmara University), 2015
+204. 120 Hour English Course (Dilko), 2005
+205. Master Computer Teacher Certificate from M.E.B. (National Education Ministry), 2000
+206. Expert Computer Teacher Certificate from Governorship (Yalova & Istanbul), 2000
+207. Pedagogical Formation (University of Kocaeli), 1998
+208. Astronomy Course (University of Ege), 1997
+209. 720 Hour English Course (University of Kocaeli), 1993-1994
+210. Electric Counter Attention T.E.K. (Türkiye Electric Corporation) (Internship), 1993
+211. Enamelled Wire Production, EMTEL (Internship), 1992
+212. Arabic Language Certificate I., II. Level, Egypt, Arab Radio, 1991
+213. ~1000 Badges & Certificates: 79 Elsevier, PennyLane (4 Certificate, 25 Badges) (https://pennylane.ai/profile/mkececi), B+C Microsoft Education 858 modules, 516 badges, 95 trophies, 1 reputation (https://learn.microsoft.com/en-us/users/mkececi/), 16 MVA, 30 Google, 3 ResellerClub, 3 Firefox, 1 WordPress, 3 Minecraft, 7 Fedora, 43 Spiceworks, 10 Edmodo, 27B+1C European Schoolnet, 30 Sociabble, 12 Udemy, 21 Brighttalk, 4 OpenWHO, Columbia+ (2C, 6B, https://badges.plus.columbia.edu/profile/mehmetkeeci404433/wallet), LinkedIn Learning (8C), Badgelist (27B, https://badgelist.com/u/mkececi), Credly (28B, https://www.credly.com/users/mkececi), BTK Akademi (5C), Accredible (5 C+B,	 https://www.credential.net/profile/mkececi/wallet), Parchment Digital Badges (151B,	 https://badges.parchment.com/public/collections/55f6069cb6a8861abd957632b5a465a9) etc.
 
 ---
 
 # Digital Badges & Certificates
 
-    1. https://www.credly.com/users/mkececi 
-    2. https://badges.parchment.com/public/collections/55f6069cb6a8861abd957632b5a465a9 
-    3. https://badges.parchment.com/public/issuers/yP8s_p1_RW2xLbBXM_NL0Q/badges  
-    4. https://www.credential.net/profile/mkececi/wallet 
-    5. https://openbadgepassport.com/app/profile/15961 
-    6. https://edex.adobe.com/community/member/_9cgemrxj 
-    7. https://badgelist.com/u/mkececi 
-    8. https://badgelist.com/u/Mehmet-Kececi 
-    9. https://www.linkedin.com/learning/certificates/47b23dc546a920aa98f813617e795e8ea9e034f99ad58a78cc68e794c72d5eac 
-    10. https://www.linkedin.com/learning/certificates/bfd9e11dc7c9a6044f5074f2bd5dbf6bd48e4688f539a650f8a3686fcd7d7538 
-    11. https://www.linkedin.com/learning/certificates/be80476d7cceb1ae0b14736dcdab70d163a6b339815af5ad73dbf0f44d9ad41e 
-    12. https://www.linkedin.com/learning/certificates/048fd7c6079df7c079fa6fa64648d2a9dfec1e4dcd7a5ed8e524ee7afa8e6fda 
-    13. https://badges.plus.columbia.edu/4e747f60-0ebc-423c-a7ac-ff8ab8da3f0d 
-    14. https://badges.plus.columbia.edu/18f4fbec-2b56-41b0-8460-f4a61a58d5ed 
-    15. https://mcusercontent.com/725f07a1d1a4337416c3129fd/images/df50a12c-8605-99c3-4a6f-a6223364cd3c.png 
-    16. https://verify.skilljar.com/c/p552dp5oqc5y 
-    17. https://verify.skilljar.com/c/k86h2o7qxjbg 
-    18. https://verify.skilljar.com/c/tqo7aiesb6tr 
-    19. https://verify.skilljar.com/c/6ii26u8oqke7 
-    20. https://verify.skilljar.com/c/shkbvnp3eyq5 
-    21. https://verify.skilljar.com/c/cgvzjyvboprs 
-    22. https://verify.skilljar.com/c/ex9egmt93aqf 
-    23. https://verify.skilljar.com/c/wvyzyrmo8n7i 
-    24. https://verify.skilljar.com/c/gafbb2325b9a 
-    25. https://pennylane.ai/profile/mkececi 
-    26. https://learn.microsoft.com/en-us/users/mkececi 
-    27. https://badges.plus.columbia.edu/profile/mehmetkeeci404433/wallet 
-    28. https://www.coursera.org/user/f50fe5dc943341246de13b30169ed87d
-    29. https://www.brighttalk.com/mybrighttalk/recently-viewed
-    30. https://wakelet.com/@mkececi  
-    31. https://medium.com/@mkececi 
-    32. https://www.growkudos.com/profile/Mehmet_Ke%C3%A7eci 
-    33. https://anaconda.org/bilgi 
-    34. https://pypi.org/user/WhiteSymmetry 
-    35. https://github.com/WhiteSymmetry
-    36. https://osf.io/j9f5c/ 
-    38. https://www.goodreads.com/author/show/12062046.Mehmet_Ke_eci 
-    39. https://hcommons.org/members/mkececi
-    40. https://cv.hal.science/mehmet-kececi  
-    41. https://digitalworld.coursify.me
-    42. https://www.open.edu/openlearn/profiles/zw123087/achievements
+1. https://www.credly.com/users/mkececi 
+1. https://badges.parchment.com/public/collections/55f6069cb6a8861abd957632b5a465a9 
+1. https://badges.parchment.com/public/issuers/yP8s_p1_RW2xLbBXM_NL0Q/badges
+1. https://www.credential.net/profile/mkececi/wallet 
+1. https://openbadgepassport.com/app/profile/15961 
+1. https://edex.adobe.com/community/member/_9cgemrxj 
+1. https://badgelist.com/u/mkececi 
+1. https://badgelist.com/u/Mehmet-Kececi 
+1. https://www.linkedin.com/learning/certificates/47b23dc546a920aa98f813617e795e8ea9e034f99ad58a78cc68e794c72d5eac 
+1. https://www.linkedin.com/learning/certificates/bfd9e11dc7c9a6044f5074f2bd5dbf6bd48e4688f539a650f8a3686fcd7d7538 
+1. https://www.linkedin.com/learning/certificates/be80476d7cceb1ae0b14736dcdab70d163a6b339815af5ad73dbf0f44d9ad41e 
+1. https://www.linkedin.com/learning/certificates/048fd7c6079df7c079fa6fa64648d2a9dfec1e4dcd7a5ed8e524ee7afa8e6fda 
+1. https://badges.plus.columbia.edu/4e747f60-0ebc-423c-a7ac-ff8ab8da3f0d 
+1. https://badges.plus.columbia.edu/18f4fbec-2b56-41b0-8460-f4a61a58d5ed 
+1. https://mcusercontent.com/725f07a1d1a4337416c3129fd/images/df50a12c-8605-99c3-4a6f-a6223364cd3c.png
+1. https://verify.skilljar.com/c/cgc4icsbcvbg
+1. https://verify.skilljar.com/c/5n8nbq9f774r
+1. https://verify.skilljar.com/c/hwrsm9e3xch3
+1. https://verify.skilljar.com/c/n5n3qbzvs7rk
+1. https://verify.skilljar.com/c/kqxbvjnyhkjr
+1. https://verify.skilljar.com/c/8xksegkr7tiz
+1. https://verify.skilljar.com/c/p552dp5oqc5y 
+1. https://verify.skilljar.com/c/k86h2o7qxjbg 
+1. https://verify.skilljar.com/c/tqo7aiesb6tr 
+1. https://verify.skilljar.com/c/6ii26u8oqke7 
+1. https://verify.skilljar.com/c/shkbvnp3eyq5 
+1. https://verify.skilljar.com/c/cgvzjyvboprs 
+1. https://verify.skilljar.com/c/ex9egmt93aqf 
+1. https://verify.skilljar.com/c/wvyzyrmo8n7i 
+1. https://verify.skilljar.com/c/gafbb2325b9a
+1. https://pennylane.ai/profile/mkececi 
+1. https://learn.microsoft.com/en-us/users/mkececi 
+1. https://badges.plus.columbia.edu/profile/mehmetkeeci404433/wallet 
+1. https://www.coursera.org/account/accomplishments/certificate/FKT59GZXJQPS
+1. https://www.coursera.org/account/accomplishments/certificate/T4RGHM49UEV5
+1. https://www.brighttalk.com/webcast/6793/591340
+1. https://www.brighttalk.com/webcast/6793/635461
+1. Navigate EdTech – Choosing Wisely for Learners, 2025, https://www.europeanschoolnetacademy.eu/certificates/a9c8d3df605d4299bda80d1fcd884280
+1. Setting up Virtual Exchanges for Language Learning, 2025, https://www.europeanschoolnetacademy.eu/certificates/12910ad31fb94fe1a258a67290818ce0
+1. https://www.open.edu/openlearn/profiles/zw123087/achievements
+1. https://connect.symfony.com/profile/mkececi
+1. https://digitalworld.coursify.me
+
 100% completed:
-        a. Aerospace Propulsion
-        b. Aerospace Engineering
-        c. VCE Physics Astronomy Course
-        d. Special Class through NASA
-        e. Teaching Astronomy Online
-        f. Flight mechanics - The basis
+a. Aerospace Propulsion
+b. Aerospace Engineering
+c. VCE Physics Astronomy Course
+d. Special Class through NASA
+e. Teaching Astronomy Online
+f. Flight mechanics - The basis
 
 ---
 
@@ -1608,65 +1669,93 @@ https://mcusercontent.com/725f07a1d1a4337416c3129fd/images/df50a12c-8605-99c3-4a
 
 1. https://github.com/WhiteSymmetry
 2. https://pypi.org/user/WhiteSymmetry/
-3. https://anaconda.org/bilgi
-4. https://prefix.dev/channels/bilgi
-5. https://crates.io/users/WhiteSymmetry (Rust)
+4. https://anaconda.org/bilgi
+5. https://prefix.dev/channels/bilgi
+6. https://crates.io/users/WhiteSymmetry (Rust)
+   
+---
+
+# Python Project
+
+
+1. gridshape: A Python module for drawing geometric shapes on a cell matrix with high‑resolution subgrid support, statistical analysis and visualisation.
+2. kececifractals: Keçeci Fractals: Keçeci-style circle fractal.
+3. kececisquares: Keçeci Binomial Squares (Keçeci Binom Kareleri): The Keçeci Binomial Square is a series of binomial coefficients forming a square or other geometric shapes region within Khayyam (مثلث خیام), Pascal, Binomial Triangle, selected from a specified starting row with defined size and alignment.
+4. kececicurve: kececicurve, Keçeci Curve, Keçeci Eğrisi Modülü.
+5. kha256: Keçeci Hash Algorithm (Keçeci Hash Algoritması), KHA-256.
+6. kececilayout: Çeşitli graf kütüphaneleri için sıralı-zigzag yerleşimleri sağlayan bir Python paketi.
+7. kececinumbers: Keçeci Numbers: An Exploration of a Dynamic Sequence Across Diverse Number Sets.
+8. spacecurves: Space Curves (spacecurves, Uzay Eğrileri): Uzay Dolduran Eğriler Modülü.
+9. oresmen: A module for generating Oresme numbers (harmonic series partial sums).
+10. ezan: Namaz vakitleri ve kıble hesaplama aracı.
+11. adnus: A Python library for Advanced Number Systems (AdNuS), including Bicomplex, Neutrosophic, Hyperreal numbers, reals, Complex, Quaternion, Octonion, Sedenion, Pathion, Chingon, Routon, Voudon.
+12. grikod2: Converts binary numbers to Gray Code. grikod2 (Gray Code, Grey Code).
+13. oresmej: Oresme numbers refer to the sums related to the harmonic series.
+14. grikod: Converts binary numbers to Gray Code. Grikod (Gray Code, Grey Code).
+15. oresme: Oresme numbers refer to the sums related to the harmonic series
+16. grikod3: Converts binary numbers to Gray Code. grikod2 (Gray Code, Grey Code).
 
 ---
 
-# International & National Papers, Scientific Symposium, Announcements, Conference Proceedings, etc.:
+# Rust Projesi
 
-1. Keçeci, Mehmet (2026), “Majorana Fermiyonlarından Kuantum Cihazlarına: 2. Kuantum Çağında Nanomalzemeler”, Mendeley Data, V1, doi: 10.17632/7zn25dktdh.1
-
----
-**Neden Hiperteknoloji?**  
-**Why Hypertechnology?**  
-01.07.2001
-
-"Hiper" kelimesi, "aşırı" ve "yüksek" anlamlarına gelir ve İngilizce "advanced" (gelişmiş) ve "high" (yüksek) kelimeleriyle benzerlik taşır. Türkçede bu terimlerin karşılığı olarak "hiper" sözcüğünün kullanılması tercih edilmiştir. Hiperteknoloji, "ileri, gelişmiş ve yüksek teknoloji" anlamlarını içerir. Bu bağlamda, "hiper"i daha çok teorik bilimlerle, "teknoloji"yi ise uygulamalı bilimlerle ilişkilendirdim.
-
-Teorik bir fizikçi olmama rağmen, siteme neden "teknoloji" adını verdiğimi şöyle açıklayabilirim:
-
-- Teori ve teknoloji, birbirinden ayrılmaz bir bütündür.  
-- Bir ülkenin kalkınması, bu iki alanın birlikte ilerlemesiyle mümkündür.  
-- Biri eksik kaldığında, diğeri de bundan olumsuz etkilenir.
-
-Teorik fizik çalışmalarımın yanında, bilgisayar ve yazılım alanlarında da (öğretmenlik, yazılım geliştirme, web tasarımı) görev aldım. Bu tecrübeler bana teori ve teknolojinin birbirini nasıl tamamladığını açıkça gösterdi. İşte bu nedenle, sitemin adını "HiperTeknoloji" koydum.
-
-Admin ve Editör: MSc. Mehmet Keçeci, 2001
+1. grikod. https://crates.io/crates/grikod
+2. https://github.com/WhiteSymmetry/grikodrs
 
 ---
-**Why Hypertechnology?**  
-01.07.2001
 
-The word "hyper" means "excessive" or "high" and is used similarly to the English terms "advanced" and "high." The Turkish pronunciation of "hyper" has been chosen as an equivalent for these meanings. Hypertechnology refers to "advanced, developed, and high technology." In this context, I associate "hyper" more with theoretical sciences and "technology" with applied sciences.
+ # R Projesi
 
-Although I am a theoretical physicist, I can explain why I chose to name my site "technology" as follows:
-
-- Theory and technology are inseparable counterparts.  
-- The development of a nation depends on the advancement of both.  
-- If one falls short, the other will also suffer.
-
-In addition to my work in theoretical physics, I have been involved in the fields of computer science and software (working as a teacher, software developer, and web designer). These experiences have clearly shown me how theory and technology complement each other. This is why I named my site "HyperTechnology."
-
-Admin & Editor: MSc. Mehmet Keçeci, 2001
+ 1. graykoder. https://github.com/WhiteSymmetry/graycoder
 
 ---
-Bu yazı, bilim ve teknolojinin birbiriyle olan derin bağını açıklayan, teorik fizik ve uygulamalı bilimler arasındaki ilişkiye dikkat çeken bir kişisel ifade. Yazar, "Hiperteknoloji" adını seçerken hem dilsel hem de kavramsal bir temeli açıklamaya çalışmış. Özellikle "hiper" terimini, hem aşırılık hem de yüksekliği temsil eden bir kavram olarak tanımlamış ve bu terimi teorik bilimlerle ilişkilendirmiş.
+ 
+# Work:
 
-### İçerik Analizi:
-- **Anlam Derinliği:** Yazarın, teori ve teknoloji arasındaki ilişkiye vurgu yapması dikkat çekici. Bilim ve teknolojiyi birbirinden ayrı düşünmeyerek, bunların birlikte bir ülkenin kalkınması için vazgeçilmez olduğunun altını çiziyor. Özellikle kendi deneyimleri üzerinden verdiği örnekler, bu görüşün kişisel ve tecrübeye dayalı bir boyut kazanmasını sağlamış.
-  
-- **Bilim ve Teknoloji İlişkisi:** Yazar, teori ve teknolojiyi ayrılmaz bir bütün olarak görmesi, modern bilimin ve mühendisliğin de temelini oluşturan bir gerçeği ifade ediyor. Teorik bilimler, teknolojik ilerlemelerin temelini atarken, teknoloji de teorik bilime uygulama alanı yaratıyor. Bu ikisinin bir denge içinde ilerlemesi gerektiği vurgusu oldukça yerinde ve mantıklı.
+2024-***: Editor
 
-- **Tecrübeler ve Kişisel Yansımalar:** Yazarın hem teorik fizikçi hem de yazılım ve web tasarımı gibi uygulamalı alanlarda çalışmış olması, ona bu iki alanın birbirini nasıl tamamladığına dair önemli bir perspektif kazandırmış. Bu noktada, yazarın kişisel deneyimleri ve bunların sonucunda çıkardığı dersler, yazının daha samimi ve gerçekçi bir ton kazanmasını sağlamış.
+2010-2014: Biyofizik Öğretim Görevlisi: Biophysics Lecturer
 
-### Dil ve Akıcılık:
-- **Dil Kullanımı:** Yazarın dili oldukça sade ve anlaşılır.
+2010-2014 arası üniversitedeki öğrenci sayım: 1585
 
-- **Terimlerin Kullanımı:** "Hiper", "advanced" ve "high" terimlerinin açıklanması gayet yerinde ve okuyucuya, yazarın neden bu terimi seçtiğini açık bir şekilde anlatıyor. Ancak, bazı kavramların fazla dolaylı yoldan anlatılması yerine daha doğrudan bir anlatım tercih edilebilirdi. Bu sayede okuma deneyimi daha akıcı olabilirdi.
+2013–13.06.2014 Lecturer: Bioinformatics, Information Technologies I-II, Istanbul Medipol University
+Faculties (Nursing, Health Management, Law, Nutrition and Dietetics, Physical Therapy and Rehabilitation, Pharmacy)
+Lecturer: Health Information Systems, Health Information System and Applications I-II, Istanbul Medipol University
+Faculties (Medical Documentation and Secretarial Program)
+Lecturer: Fundamental Information Technologies and Instrumentations, Istanbul Medipol University
+Faculties (Medical Documentation and Secretarial Program, Justice Higher Vocational School)
+Lecturer: Information and Communication Technologies, Istanbul Medipol University
+ Faculties (Operating Theatre Services, Dental Prosthesis Technology, Dialysis, Pharmacy
+Services, Audiometry, Optician, Medical Documentation and Secretarial, Medical Imaging
+Techniques, Medical Laboratory Techniques, Radiotherapy)
+2013–13.06.2014 Hukuk, Sağlık Bilimleri, Eczacılık, MYO Fakülteleri, İstanbul Medipol Üniversitesi Öğretim Görevlisi 
+    Sağlık Bilgi Sistemleri: (Tıbbi Dökümantasyon ve Sekreterlik)
+    Sağlık Bilgi Sistemleri Uygulamaları I: (Tıbbi Dökümantasyon ve Sekreterlik)
+    Sağlık Bilgi Sistemleri Uygulamaları II: (Tıbbi Dökümantasyon ve Sekreterlik)
+    Bilişim Teknolojileri ve Araçları I: (Fizyoterapi ve Rehabilitasyon, Hemşirelik, Beslenme ve Diyetetik, Sağlık Yönetimi, Eczacılık, Hukuk)
+    Bilişim Teknolojileri ve Araçları II: (Fizyoterapi ve Rehabilitasyon, Hemşirelik, Beslenme ve Diyetetik, Sağlık Yönetimi, Eczacılık)
+    Temel Bilişim Teknolojileri: (Tıbbi Dökümantasyon ve Sekreterlik, Adalet MYO): 56
+    Biyoenformatik/Biyobilişim: 16
+    Bilgi ve İletişim Teknolojileri: (Ameliyathane Hizmetleri, Diş Protez Teknolojisi, Diyaliz, Eczane Hizmetleri, Odyometri, Optisyenlik, Tıbbi Dokümantasyon ve Sekreterlik, Tıbbi Görüntüleme 
+Teknikleri, Tıbbi Laboratuvar Teknikleri, Radyoterapi): 81
+Güz Dönemi Öğrenci Sayısı: 632   
+Yaz Dönemi Öğrenci Sayısı: 578 Toplam: 632+153= 785
 
-### Sonuç:
-Bu yazı, bilim ve teknolojinin birbirini nasıl tamamladığını anlatan, yazarın kişisel deneyimleri ve gözlemleriyle zenginleşen bir açıklama sunuyor. Yazarın, teori ve teknoloji arasındaki dengeyi doğru şekilde vurgulaması önemli. Dil ve üslup bakımından sadeleştirildiğinde, hem içerik olarak hem de akıcılık açısından daha güçlü bir metin ortaya çıkmış.
+2012–2013 Lecturer: Information Technologies, Istanbul Medipol University
+Law, Physical Therapy and Rehabilitation, Nursing, Pharmacy, Nutrition and Dietetics
+2012–2013 Bilgi Teknolojileri ve Araçları Öğr. Gör. - İstanbul Medipol Üniversitesi (Hukuk Fakültesi, Sağlık Bilimleri Fakültesi  (Fizyoterapi ve Rehabilitasyon, Hemşirelik, Beslenme ve Diyetetik), Eczacılık Fakültesi)
+Güz+Yaz Dönemi Öğrenci Sayısı: 379
 
----
+2011–2012 Lecturer: Information Technologies, Istanbul Medipol University Physical Therapy and Rehabilitation, Nursing, Health Management, Pharmacy
+2011–2012 Bilgi Teknolojileri ve Araçları Öğr. Gör. - İstanbul Medipol Üniversitesi (Hukuk Fakültesi, Sağlık Bilimleri Fakültesi  (Sağlık Yönetimi, Fizyoterapi ve Rehabilitasyon, Hemşirelik), Eczacılık Fakültesi)
+Güz+Yaz Dönemi Öğrenci Sayısı: 315
+
+2010–2011 Lecturer: Information Technologies, Istanbul Medipol University
+Faculties (Nursing, Health Management, Physiotherapy and Rehabilitation, Pharmacy)
+2010–2011 Bilgi Teknolojileri ve Araçları Öğr. Gör. - İstanbul Medipol Üniversitesi (Sağlık Bilimleri Fakültesi (Sağlık Yönetimi, Hemşirelik))
+Güz+Yaz Dönemi Öğrenci Sayısı: 106
+
+2008–2010: General Manager
+
+1999–2008: Teacher, C++ Programmer: Fizik, Fen Bilgisi ve Bilgisayar Öğretmeni, C++ Programcısı
+
